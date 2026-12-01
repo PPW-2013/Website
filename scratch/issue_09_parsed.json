@@ -1,0 +1,4593 @@
+[
+  {
+    "page": 1,
+    "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 1 O F 6\nThe AI Leadership Brief\nEdition 09.15 · 16–30 Nov 2026 · By Jayaraman (Jay) Ganapathi, People Prime Worldwide · For business CXOs and senior leaders · Two-week edition\n0 1 G R OW T H · P 1\nCA R TO O N & TO P N E W S\n↑ Agenda\nTHE CODE THAT RUNS YOUR BUSINESS\nTHE ONE\nNOBODY\nCHECKED\nAI\nBehind the cartoon. A person checks one door at a time. Software that hunts\nfor flaws does not — it can try every door at once, and keep trying, at a cost\nthat no longer limits anyone. Most businesses cannot list all their doors. The\nfeature below sets out which parts of your estate have them, the eleven ways\nattackers get through, and the eight things to ask for this month.\nTO P N E WS · 1 6 – 3 0 N OV 2 0 2 6\n1. Code became the main way in. In Verizon's 2026\nbreach report, using a flaw in software overtook stolen\npasswords as the top route into breaches, and breaches\ninvolving a third party rose to 48%. The feature below\nsets out what a business can do about it. Verizon DBIR\n2026\n2. A US state regulator sued a model maker over agent\nincidents. California's attorney general filed suit against\nOpenAI on 17 Nov, alleging that inadequate safeguards\nduring testing contributed to a hack and other cyber\nincidents. These are allegations, untested in court;\nOpenAI's response was not available to us. Regulation\nweekly\n3. $5bn into AI drug design. Isomorphic Labs raised a\n$5bn Series C on 17 Nov, co-led by Greenoaks and\nSequoia, the largest AI round of the fortnight. Funding\nrecord\n4. Chip shipments stopped to four countries. Nvidia told\nmanufacturing partners to halt shipments of servers\ncontaining its chips to Malaysia, Singapore, Thailand\nand Indonesia, following new US export licence rules,\nper the Financial Times via Reuters. Check your\nhardware lead times. FT via Reuters, as relayed\n5. EU labelling duty lands 2 Dec. The AI Act's synthetic-\ncontent transparency obligations were deferred to 2\nDecember 2026 — this week. If you publish AI-\ngenerated media in the EU, it is now. AI Act timeline\n6. An attack system that needs no attacker. Google’s\nsecurity researchers reported on 16 Nov finding a\nframework that compares software before and after a\nsupplier publishes a fix, works out the flaw, writes the\nattack and runs it — with no person involved. Google via\nCSO Online\nA L S O R E P O R T E D · W E A K E R S O U R C I N G\nUNQUALIFIED\nTwo model makers went to court with a platform. OpenAI was\nreported on 28 Nov to have countersued Apple — a commercial dispute between\nsuppliers you may both depend on. Daily brief\nUNQUALIFIED\nUniversities began dropping AI detectors. Reported in late Nov as too\nunreliable to act on. If you screen job applications or supplier submissions for AI-\nwritten text, the same limitation applies to you. Daily brief\nAGENDA\n5 T H E M E S · T A P T O J U M P\nShort on time? Top news → Your role → Leadership actions\n01 GROWTH\nWhere is new revenue coming\nfrom?\nP3 Sector index · 23\nindustries\nP5 Lead · The returns gap\n02 COST\nWhat does it cost to run?\nP3 Key numbers\nP6 Model releases and prices\n03 RISK\nWhat could go wrong?\nP1 Feature · The code that\nruns your business\nP6 Laws, rules & guidance\n04 CAPITAL\nWhere is money going?\nP6 Investments · $100M and\nabove\nP6 Infrastructure & capacity\n05 PEOPLE\nWho does the work?\nP5 Workforce & talent\nP4 Leaders said\nAlso in this issue: Regional index · 9 regions · Supplier & governance risk · What we rejected this fortnight · Caution note. Not in this issue: upcoming events — no organiser's\nown page could be confirmed for the period. Every source name is a link to the original.\nT H E F E AT U R E · A I AT TAC K S O N T H E C O D E YO U R U N\nPAGES 1–2\nThe code that runs your business can cost you the business\nYour business runs on code at every level: the firewalls and security tools guarding the doors, the database, the operating systems, the applications your own\npeople built years ago, the free building blocks — and now what AI writes. Using a flaw in any of it has overtaken stolen passwords as the most common way in,\nthe first such change in nineteen years. Three attacks, the eleven ways in, and eight things to ask for this month.\n0 3 R I S K · P 1\nF E AT U R E : T H E C O D E T H AT R U N S YO U R B U S I N E S S\n↑ Agenda\nSOFTWARE SUPPLY CHAIN · WHY A CXO SHOULD CARE NOW\nWhen people say “our code”, they picture something a programmer\nwrote last month. The code your business actually depends on is older,\nfar larger, and mostly bought in. It is the firewalls and security tools\nmeant to guard the doors. It is the database holding your customers,\norders and payments, and the operating system on every server, laptop\nand till. It is the applications your own people wrote years ago, often by\nstaff who have since left. It is the free building blocks that modern\nsoftware pulls in automatically, which nobody chose one by one. And last,\nand smallest, it is the code that artificial intelligence writes today.\nAny of them can contain a flaw, and an attacker does not care which. In\nVerizon’s 2026 breach report, using a flaw in software overtook stolen\npasswords as the single most common way into a business — 31%\nagainst 13%, the first such change in nineteen years — and the share of\nbreaches involving a supplier rose from 30% to 48%.\nIn most cases the fix already existed. One 2026 vendor study of\nenterprise breaches, reported in the trade press, found more than 60%\nbegan with a flaw for which a fix had already been published. The typical\nbusiness takes 43 days to finish installing one. And for older systems\nthere is no fix at all: when a supplier ends support, security updates\nsimply stop, and nearly 40% of the most-targeted flaws of 2025 were in\nequipment already past that date.\nWhat has changed is who is doing this, and how little it now costs them.\nThese are organised campaigns, not opportunists: months-long\noperations against the public libraries businesses download software\nfrom, some run by criminal enterprises and some tied by researchers to\nstate-backed programmes. And the work is increasingly done by\nmachines rather than people. Google’s researchers reported in\nNovember finding an attack system that compares software before and\nafter a supplier publishes a fix, works out the flaw, writes the attack and\nruns it — with no person involved — and in one campaign the attackers\nused an AI assistant to choose targets. A fix is now a map for the\nattacker as well as a repair for you. Meanwhile AI writes a growing share\nof new code: in one supplier’s 2026 testing, 38–44% of coding tasks still\nproduced a flaw someone could use, and a separate 2026 study found\nwork co-written by one widely used AI coding assistant leaked passwords\nand access keys at about twice the normal rate — and that assistant is\nClaude Code, the tool used to draft this newsletter.\nOpen: Verizon DBIR 2026 · SecurityWeek · TuxCare 2026, as reported · Cisco · Acronis\n· Google via CSO Online · Veracode · GitGuardian\nThe feature continues on page 2 — three attacks, eleven routes in, and what to ask for.\nThe AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 1 of 6\n",
+    "blocks": [
+      {
+        "bbox": [
+          34.0,
+          28.7,
+          560.0,
+          71.6
+        ],
+        "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 1 O F 6\nThe AI Leadership Brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          74.3,
+          557.9,
+          82.6
+        ],
+        "text": "Edition 09.15 · 16–30 Nov 2026 · By Jayaraman (Jay) Ganapathi, People Prime Worldwide · For business CXOs and senior leaders · Two-week edition"
+      },
+      {
+        "bbox": [
+          38.5,
+          95.9,
+          556.3,
+          105.2
+        ],
+        "text": "0 1 G R OW T H · P 1\nCA R TO O N & TO P N E W S\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          156.8,
+          118.2,
+          258.6,
+          124.1
+        ],
+        "text": "THE CODE THAT RUNS YOUR BUSINESS"
+      },
+      {
+        "bbox": [
+          216.3,
+          144.5,
+          236.9,
+          159.7
+        ],
+        "text": "THE ONE\nNOBODY\nCHECKED"
+      },
+      {
+        "bbox": [
+          54.4,
+          166.8,
+          59.7,
+          172.3
+        ],
+        "text": "AI"
+      },
+      {
+        "bbox": [
+          330.2,
+          117.4,
+          556.6,
+          160.3
+        ],
+        "text": "Behind the cartoon. A person checks one door at a time. Software that hunts\nfor flaws does not — it can try every door at once, and keep trying, at a cost\nthat no longer limits anyone. Most businesses cannot list all their doors. The\nfeature below sets out which parts of your estate have them, the eleven ways\nattackers get through, and the eight things to ask for this month."
+      },
+      {
+        "bbox": [
+          34.0,
+          180.7,
+          140.8,
+          187.2
+        ],
+        "text": "TO P N E WS · 1 6 – 3 0 N OV 2 0 2 6"
+      },
+      {
+        "bbox": [
+          37.0,
+          194.7,
+          206.1,
+          243.5
+        ],
+        "text": "1. Code became the main way in. In Verizon's 2026\nbreach report, using a flaw in software overtook stolen\npasswords as the top route into breaches, and breaches\ninvolving a third party rose to 48%. The feature below\nsets out what a business can do about it. Verizon DBIR\n2026"
+      },
+      {
+        "bbox": [
+          37.0,
+          248.0,
+          205.5,
+          288.6
+        ],
+        "text": "2. A US state regulator sued a model maker over agent\nincidents. California's attorney general filed suit against\nOpenAI on 17 Nov, alleging that inadequate safeguards\nduring testing contributed to a hack and other cyber\nincidents. These are allegations, untested in court;"
+      },
+      {
+        "bbox": [
+          221.3,
+          194.7,
+          377.1,
+          209.8
+        ],
+        "text": "OpenAI's response was not available to us. Regulation\nweekly"
+      },
+      {
+        "bbox": [
+          214.1,
+          214.2,
+          375.9,
+          246.6
+        ],
+        "text": "3. $5bn into AI drug design. Isomorphic Labs raised a\n$5bn Series C on 17 Nov, co-led by Greenoaks and\nSequoia, the largest AI round of the fortnight. Funding\nrecord"
+      },
+      {
+        "bbox": [
+          214.1,
+          251.0,
+          379.0,
+          299.8
+        ],
+        "text": "4. Chip shipments stopped to four countries. Nvidia told\nmanufacturing partners to halt shipments of servers\ncontaining its chips to Malaysia, Singapore, Thailand\nand Indonesia, following new US export licence rules,\nper the Financial Times via Reuters. Check your\nhardware lead times. FT via Reuters, as relayed"
+      },
+      {
+        "bbox": [
+          391.1,
+          194.7,
+          554.0,
+          226.3
+        ],
+        "text": "5. EU labelling duty lands 2 Dec. The AI Act's synthetic-\ncontent transparency obligations were deferred to 2\nDecember 2026 — this week. If you publish AI-\ngenerated media in the EU, it is now. AI Act timeline"
+      },
+      {
+        "bbox": [
+          391.1,
+          230.7,
+          560.2,
+          279.6
+        ],
+        "text": "6. An attack system that needs no attacker. Google’s\nsecurity researchers reported on 16 Nov finding a\nframework that compares software before and after a\nsupplier publishes a fix, works out the flaw, writes the\nattack and runs it — with no person involved. Google via\nCSO Online"
+      },
+      {
+        "bbox": [
+          41.7,
+          309.8,
+          178.0,
+          316.2
+        ],
+        "text": "A L S O R E P O R T E D · W E A K E R S O U R C I N G"
+      },
+      {
+        "bbox": [
+          50.8,
+          319.4,
+          278.0,
+          341.8
+        ],
+        "text": "UNQUALIFIED\nTwo model makers went to court with a platform. OpenAI was\nreported on 28 Nov to have countersued Apple — a commercial dispute between\nsuppliers you may both depend on. Daily brief"
+      },
+      {
+        "bbox": [
+          310.0,
+          319.4,
+          552.5,
+          341.8
+        ],
+        "text": "UNQUALIFIED\nUniversities began dropping AI detectors. Reported in late Nov as too\nunreliable to act on. If you screen job applications or supplier submissions for AI-\nwritten text, the same limitation applies to you. Daily brief"
+      },
+      {
+        "bbox": [
+          45.3,
+          365.0,
+          549.9,
+          380.3
+        ],
+        "text": "AGENDA\n5 T H E M E S · T A P T O J U M P\nShort on time? Top news → Your role → Leadership actions"
+      },
+      {
+        "bbox": [
+          45.3,
+          392.4,
+          132.1,
+          416.8
+        ],
+        "text": "01 GROWTH\nWhere is new revenue coming\nfrom?"
+      },
+      {
+        "bbox": [
+          45.3,
+          420.9,
+          125.6,
+          444.7
+        ],
+        "text": "P3 Sector index · 23\nindustries\nP5 Lead · The returns gap"
+      },
+      {
+        "bbox": [
+          148.2,
+          392.4,
+          220.3,
+          409.3
+        ],
+        "text": "02 COST\nWhat does it cost to run?"
+      },
+      {
+        "bbox": [
+          148.2,
+          413.4,
+          239.7,
+          428.9
+        ],
+        "text": "P3 Key numbers\nP6 Model releases and prices"
+      },
+      {
+        "bbox": [
+          251.0,
+          392.4,
+          316.2,
+          409.3
+        ],
+        "text": "03 RISK\nWhat could go wrong?"
+      },
+      {
+        "bbox": [
+          251.0,
+          413.4,
+          332.7,
+          437.2
+        ],
+        "text": "P1 Feature · The code that\nruns your business\nP6 Laws, rules & guidance"
+      },
+      {
+        "bbox": [
+          353.9,
+          392.4,
+          421.3,
+          409.3
+        ],
+        "text": "04 CAPITAL\nWhere is money going?"
+      },
+      {
+        "bbox": [
+          353.9,
+          413.4,
+          441.4,
+          437.2
+        ],
+        "text": "P6 Investments · $100M and\nabove\nP6 Infrastructure & capacity"
+      },
+      {
+        "bbox": [
+          456.7,
+          392.4,
+          515.7,
+          409.3
+        ],
+        "text": "05 PEOPLE\nWho does the work?"
+      },
+      {
+        "bbox": [
+          456.7,
+          413.4,
+          524.3,
+          428.9
+        ],
+        "text": "P5 Workforce & talent\nP4 Leaders said"
+      },
+      {
+        "bbox": [
+          45.3,
+          458.0,
+          544.0,
+          473.8
+        ],
+        "text": "Also in this issue: Regional index · 9 regions · Supplier & governance risk · What we rejected this fortnight · Caution note. Not in this issue: upcoming events — no organiser's\nown page could be confirmed for the period. Every source name is a link to the original."
+      },
+      {
+        "bbox": [
+          41.0,
+          497.9,
+          553.4,
+          518.6
+        ],
+        "text": "T H E F E AT U R E · A I AT TAC K S O N T H E C O D E YO U R U N\nPAGES 1–2\nThe code that runs your business can cost you the business"
+      },
+      {
+        "bbox": [
+          41.0,
+          521.3,
+          546.8,
+          546.7
+        ],
+        "text": "Your business runs on code at every level: the firewalls and security tools guarding the doors, the database, the operating systems, the applications your own\npeople built years ago, the free building blocks — and now what AI writes. Using a flaw in any of it has overtaken stolen passwords as the most common way in,\nthe first such change in nineteen years. Three attacks, the eleven ways in, and eight things to ask for this month."
+      },
+      {
+        "bbox": [
+          38.5,
+          564.6,
+          556.3,
+          574.0
+        ],
+        "text": "0 3 R I S K · P 1\nF E AT U R E : T H E C O D E T H AT R U N S YO U R B U S I N E S S\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          584.5,
+          266.9,
+          591.5
+        ],
+        "text": "SOFTWARE SUPPLY CHAIN · WHY A CXO SHOULD CARE NOW"
+      },
+      {
+        "bbox": [
+          34.0,
+          594.9,
+          288.3,
+          681.1
+        ],
+        "text": "When people say “our code”, they picture something a programmer\nwrote last month. The code your business actually depends on is older,\nfar larger, and mostly bought in. It is the firewalls and security tools\nmeant to guard the doors. It is the database holding your customers,\norders and payments, and the operating system on every server, laptop\nand till. It is the applications your own people wrote years ago, often by\nstaff who have since left. It is the free building blocks that modern\nsoftware pulls in automatically, which nobody chose one by one. And last,\nand smallest, it is the code that artificial intelligence writes today."
+      },
+      {
+        "bbox": [
+          34.0,
+          686.4,
+          281.0,
+          733.6
+        ],
+        "text": "Any of them can contain a flaw, and an attacker does not care which. In\nVerizon’s 2026 breach report, using a flaw in software overtook stolen\npasswords as the single most common way into a business — 31%\nagainst 13%, the first such change in nineteen years — and the share of\nbreaches involving a supplier rose from 30% to 48%."
+      },
+      {
+        "bbox": [
+          34.0,
+          738.9,
+          285.5,
+          786.1
+        ],
+        "text": "In most cases the fix already existed. One 2026 vendor study of\nenterprise breaches, reported in the trade press, found more than 60%\nbegan with a flaw for which a fix had already been published. The typical\nbusiness takes 43 days to finish installing one. And for older systems\nthere is no fix at all: when a supplier ends support, security updates"
+      },
+      {
+        "bbox": [
+          306.1,
+          594.9,
+          554.5,
+          612.8
+        ],
+        "text": "simply stop, and nearly 40% of the most-targeted flaws of 2025 were in\nequipment already past that date."
+      },
+      {
+        "bbox": [
+          306.1,
+          618.9,
+          561.1,
+          772.6
+        ],
+        "text": "What has changed is who is doing this, and how little it now costs them.\nThese are organised campaigns, not opportunists: months-long\noperations against the public libraries businesses download software\nfrom, some run by criminal enterprises and some tied by researchers to\nstate-backed programmes. And the work is increasingly done by\nmachines rather than people. Google’s researchers reported in\nNovember finding an attack system that compares software before and\nafter a supplier publishes a fix, works out the flaw, writes the attack and\nruns it — with no person involved — and in one campaign the attackers\nused an AI assistant to choose targets. A fix is now a map for the\nattacker as well as a repair for you. Meanwhile AI writes a growing share\nof new code: in one supplier’s 2026 testing, 38–44% of coding tasks still\nproduced a flaw someone could use, and a separate 2026 study found\nwork co-written by one widely used AI coding assistant leaked passwords\nand access keys at about twice the normal rate — and that assistant is\nClaude Code, the tool used to draft this newsletter."
+      },
+      {
+        "bbox": [
+          306.1,
+          777.4,
+          559.4,
+          793.3
+        ],
+        "text": "Open: Verizon DBIR 2026 · SecurityWeek · TuxCare 2026, as reported · Cisco · Acronis\n· Google via CSO Online · Veracode · GitGuardian"
+      },
+      {
+        "bbox": [
+          301.2,
+          799.1,
+          561.3,
+          806.1
+        ],
+        "text": "The feature continues on page 2 — three attacks, eleven routes in, and what to ask for."
+      },
+      {
+        "bbox": [
+          34.0,
+          814.8,
+          561.3,
+          821.9
+        ],
+        "text": "The AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 1 of 6"
+      }
+    ],
+    "links": [
+      {
+        "from": [
+          521.2,
+          94.5,
+          561.0,
+          106.5
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          163.5,
+          228.0,
+          201.0,
+          235.5
+        ],
+        "text": "Verizon DBIR",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          44.2,
+          236.2,
+          59.2,
+          243.8
+        ],
+        "text": "2026",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          346.5,
+          194.2,
+          377.2,
+          201.8
+        ],
+        "text": "Regulation",
+        "uri": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly",
+        "page": null
+      },
+      {
+        "from": [
+          221.2,
+          202.5,
+          241.5,
+          210.0
+        ],
+        "text": "weekly",
+        "uri": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly",
+        "page": null
+      },
+      {
+        "from": [
+          523.5,
+          87.8,
+          554.2,
+          95.2
+        ],
+        "text": "",
+        "uri": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly",
+        "page": null
+      },
+      {
+        "from": [
+          398.2,
+          96.0,
+          418.5,
+          103.5
+        ],
+        "text": "",
+        "uri": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly",
+        "page": null
+      },
+      {
+        "from": [
+          352.5,
+          230.2,
+          375.8,
+          237.8
+        ],
+        "text": "Funding",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          221.2,
+          239.2,
+          240.0,
+          246.8
+        ],
+        "text": "record",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          282.8,
+          292.5,
+          357.0,
+          300.0
+        ],
+        "text": "FT via Reuters, as relayed",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          504.8,
+          219.0,
+          546.0,
+          226.5
+        ],
+        "text": "AI Act timeline",
+        "uri": "https://thebotpost.com/ai-news/ai-regulation-eu-us-india-china-compared",
+        "page": null
+      },
+      {
+        "from": [
+          529.5,
+          264.0,
+          560.2,
+          271.5
+        ],
+        "text": "Google via",
+        "uri": "https://www.csoonline.com/article/4249595/google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomously.html",
+        "page": null
+      },
+      {
+        "from": [
+          398.2,
+          272.2,
+          431.2,
+          279.8
+        ],
+        "text": "CSO Online",
+        "uri": "https://www.csoonline.com/article/4249595/google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomously.html",
+        "page": null
+      },
+      {
+        "from": [
+          151.5,
+          334.5,
+          180.0,
+          342.0
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          447.0,
+          334.5,
+          475.5,
+          342.0
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          419.2,
+          371.2,
+          447.8,
+          378.8
+        ],
+        "text": "Top news",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          457.5,
+          371.2,
+          483.8,
+          378.8
+        ],
+        "text": "Your role",
+        "uri": null,
+        "page": 1
+      },
+      {
+        "from": [
+          493.5,
+          371.2,
+          549.8,
+          378.8
+        ],
+        "text": "Leadership actions",
+        "uri": null,
+        "page": 3
+      },
+      {
+        "from": [
+          45.0,
+          420.8,
+          138.8,
+          437.2
+        ],
+        "text": "P3 Sector index · 23 industries",
+        "uri": null,
+        "page": 2
+      },
+      {
+        "from": [
+          45.0,
+          437.2,
+          138.8,
+          444.8
+        ],
+        "text": "P5 Lead · The returns gap",
+        "uri": null,
+        "page": 4
+      },
+      {
+        "from": [
+          148.5,
+          413.2,
+          241.5,
+          421.5
+        ],
+        "text": "P3 Key numbers",
+        "uri": null,
+        "page": 2
+      },
+      {
+        "from": [
+          148.5,
+          421.5,
+          241.5,
+          429.8
+        ],
+        "text": "P6 Model releases and prices",
+        "uri": null,
+        "page": 5
+      },
+      {
+        "from": [
+          251.2,
+          413.2,
+          344.2,
+          429.8
+        ],
+        "text": "P1 Feature · The code that runs your business",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          251.2,
+          429.8,
+          344.2,
+          437.2
+        ],
+        "text": "P6 Laws, rules & guidance",
+        "uri": null,
+        "page": 5
+      },
+      {
+        "from": [
+          354.0,
+          413.2,
+          447.0,
+          429.8
+        ],
+        "text": "P6 Investments · $100M and above",
+        "uri": null,
+        "page": 5
+      },
+      {
+        "from": [
+          354.0,
+          429.8,
+          447.0,
+          437.2
+        ],
+        "text": "P6 Infrastructure & capacity",
+        "uri": null,
+        "page": 5
+      },
+      {
+        "from": [
+          456.8,
+          413.2,
+          549.8,
+          421.5
+        ],
+        "text": "P5 Workforce & talent",
+        "uri": null,
+        "page": 4
+      },
+      {
+        "from": [
+          456.8,
+          421.5,
+          549.8,
+          429.8
+        ],
+        "text": "P4 Leaders said",
+        "uri": null,
+        "page": 3
+      },
+      {
+        "from": [
+          96.8,
+          457.5,
+          171.0,
+          465.0
+        ],
+        "text": "Regional index · 9 regions",
+        "uri": null,
+        "page": 3
+      },
+      {
+        "from": [
+          176.2,
+          457.5,
+          253.5,
+          465.0
+        ],
+        "text": "Supplier & governance risk",
+        "uri": null,
+        "page": 3
+      },
+      {
+        "from": [
+          258.8,
+          457.5,
+          347.2,
+          465.0
+        ],
+        "text": "What we rejected this fortnight",
+        "uri": null,
+        "page": 3
+      },
+      {
+        "from": [
+          352.5,
+          457.5,
+          389.2,
+          465.0
+        ],
+        "text": "Caution note",
+        "uri": null,
+        "page": 5
+      },
+      {
+        "from": [
+          521.2,
+          563.2,
+          561.0,
+          575.2
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          325.5,
+          777.0,
+          380.2,
+          784.5
+        ],
+        "text": "Verizon DBIR 2026",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          385.5,
+          777.0,
+          426.8,
+          784.5
+        ],
+        "text": "SecurityWeek",
+        "uri": "https://www.securityweek.com/verizon-dbir-2026-vulnerability-exploitation-overtakes-credential-theft-as-top-breach-vector/",
+        "page": null
+      },
+      {
+        "from": [
+          432.0,
+          777.0,
+          510.0,
+          784.5
+        ],
+        "text": "TuxCare 2026, as reported",
+        "uri": "https://www.linuxinsider.com/?p=177700",
+        "page": null
+      },
+      {
+        "from": [
+          515.2,
+          777.0,
+          531.8,
+          784.5
+        ],
+        "text": "Cisco",
+        "uri": "https://blogs.cisco.com/?p=488364",
+        "page": null
+      },
+      {
+        "from": [
+          537.0,
+          777.0,
+          559.5,
+          784.5
+        ],
+        "text": "Acronis",
+        "uri": "https://www.acronis.com/en/tru/posts/unsupported-windows-and-actively-exploited-vulnerabilities-in-small-business-it/",
+        "page": null
+      },
+      {
+        "from": [
+          309.8,
+          786.0,
+          376.5,
+          793.5
+        ],
+        "text": "Google via CSO Online",
+        "uri": "https://www.csoonline.com/article/4249595/google-spots-the-first-hacker-ai-system-that-finds-and-exploits-flaws-autonomously.html",
+        "page": null
+      },
+      {
+        "from": [
+          381.8,
+          786.0,
+          409.5,
+          793.5
+        ],
+        "text": "Veracode",
+        "uri": "https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk",
+        "page": null
+      },
+      {
+        "from": [
+          414.8,
+          786.0,
+          449.2,
+          793.5
+        ],
+        "text": "GitGuardian",
+        "uri": "https://blog.gitguardian.com/the-state-of-secrets-sprawl-2026/",
+        "page": null
+      }
+    ]
+  },
+  {
+    "page": 2,
+    "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 2 O F 6\nThe AI Leadership Brief\n03 RISK · FEATURE (CONT.)\n0 3 R I S K · P 2\nF E AT U R E C O N T I N U E D : W H AT I T C O S T S , A N D W H AT TO D O\n↑ Agenda\nTHREE ATTACKS, AND WHAT THEY COST\n16 Nov\n2026\nAn outside supplier’s own file was altered and served to visitors of about 178\norganisations. None of their own systems was touched\nFeb–May\n2026\nOne group ran a campaign against the public libraries that businesses\ndownload software from. Google’s security researchers helped affected\ncustomers in at least 15 industries and 13 countries. In one poisoned building\nblock — reached indirectly by many AI systems — the attackers used an AI\nassistant to pick targets — recorded as one of the first times one was used to\nrun an attack of this kind\n2025\n~$1.4bn taken after malicious code reached the page customers see, by way\nof one developer’s own computer — the largest single theft of its kind\n77%\nof businesses had an incident in the previous 12 months caused by software\nthey did not write\n64%\nof passwords and keys found exposed in 2022 still worked in January 2026 —\na door left open tends to stay open for years\nCloud Security Alliance · Google Threat Intelligence · Snyk · Rubrik Zero Labs · Omdia\nvia Docker · GitGuardian. In each case the victims’ own developers wrote nothing\nwrong.\nEIGHT THINGS TO ASK FOR THIS MONTH\n1. A list of what your software is made of. Every outside piece inside your products and\nsystems. If nobody can produce it this week, that is the finding\n2. Log-ins that cannot be tricked out of people — a physical key or an app, not a code\nby text — for everyone who can change your software, and short-lived passwords for\nthe machines that publish it\n3. A test every AI-written repair must pass before it goes live — one that fails before the\nrepair and passes after — plus a person reviewing anything touching payments, log-ins\nor safety\n4. A deadline, in hours not weeks, for installing fixes on anything facing the internet that\nis already being attacked — with a temporary shield where the system itself cannot be\nchanged — and a standing count of how many supplier fixes you are behind on today\n5. An approved list of AI tools and add-ons, with anything outside it blocked from being\ninstalled\n6. Someone testing you the way an attacker would, on a schedule, against everything of\nyours reachable from the internet. The flaw they find first is the one nobody inside\nthought to look for\n7. A search of your own code for passwords and short cuts left inside it, starting with\nthe systems your own people wrote — several times more likely to be holding one than\nanything public\n8. A clause in supplier contracts holding them to the same list and the same notification\ndeadline you are held to\nGoogle, automated patching · Unit 42\nA SEQUENCE A CXO CAN FUND\n30 days\nProduce the list of what your software is made of. Put un-trickable log-ins on\neveryone who can change it. Rank by what is reachable in code you actually\nrun and known to be exploited, not by raw severity counts — that is what\nturns a four-figure list into a two-figure one. Name the executive who owns it.\n90 days\nPut the test in place so no AI-written repair goes live unchecked. Cut AI tools\nand add-ons down to an approved list. Rehearse the 24-hour European\nnotification once, as a drill.\n1 year\nHold suppliers to the same list and the same deadline in contract. Report to\nthe board how long you take to install fixes, next to the numbers you already\nreport.\nThis sequence is the editor's. No organisation named in this feature has proposed or\nendorsed it.\nClosing the code gaps in this article? People Prime Worldwide provides code review\nsupport — then AI QA, security and governance, AI modelling, and AI data services. Onsite\nor remote. people-prime.com/aiml-tech-services · jay@people-prime.com\nTHE SIX KINDS OF CODE YOUR BUSINESS RUNS ON\nThe kit\nguarding\nyour doors\nFirewalls, the equipment staff log in through from outside, and the\nsecurity tools themselves. These alone account for 22% of\nattacks that use a flaw, up almost eight-fold in a year, and they\nare the most trusted software you own — which is exactly why they\nare targeted. In one 2026 campaign the attackers got in through a\nwidely used security scanning tool and travelled onwards from\nthere\nYour\noperating\nsystems\nOn every server, laptop and till. When a supplier ends support,\nsecurity updates stop altogether — and nearly 40% of the most-\ntargeted flaws of 2025 were in equipment already past that date\nYour\ndatabase\nWhere customers, orders and payments live. The supplier\npublishes fixes on a schedule; until you install them the flaw is\npublic knowledge and your records are the prize\nApplications\nyour own\npeople wrote\nOften a decade old, written by staff who have left, understood by\nnobody still in the building. No supplier is issuing fixes for these —\nyou are the supplier, and usually nobody has been given the job\nThe free\nbuilding\nblocks\nSmall pieces of other people’s code pulled in automatically\nwhenever your software is assembled, inside your website, your\napps and the systems you sell. Nobody chose most of them one by\none\nWhat AI\nwrites now\nNew code produced far faster than before, with a measured failure\nrate, plus the assistants and add-ons that write it — most often\ninstalled without anyone approving it\nDoor-equipment figures from SecurityWeek and CSO Online on the Verizon\nDBIR; the compromised security tool from Snyk; end-of-support from Acronis\nand Cisco. Which industries are most exposed is in the sector index on page\n3.\nELEVEN WAYS THE CODE YOU RUN GETS COMPROMISED\nYour own\nedge,\nprobed\nThe largest single category. An attacker examines whatever you\nhave facing the internet, finds a serious flaw nobody inside looked\nfor, and walks in. AI has made the looking cheap\nA door\nsomeone left\nopen\nA short cut left in during building — a test log-in, a password\nwritten into the code, a hidden way in for staff — and never taken\nout. No supplier warning and no fix, so none of your patching ever\ntouches it, and AI finds it as easily as your own people could have\nA fix you\nwere given,\nunapplied\nThe supplier published the fix; you have not installed it. Their\nannouncement is what arms the attacker, who takes the fix apart\nto learn exactly what it repairs. The published flaw becomes a map\nto your systems — and the average business takes 43 days\nA fix you\npublished\nYour own fix, taken apart the same way — so publishing it starts a\nclock rather than stopping one\nSomeone\nelse's script\non your page\nThe tracking, chat or payment code your website loads from an\noutside supplier each time a customer visits. Nothing of yours has\nto change for this one — the supplier's file changes, and your\ncustomers get it\nMaintainer\naccount\nAn attacker takes over the account of whoever looks after a\nbuilding block you rely on, and issues a poisoned update\nLookalike\npackage\nA near-identical name is pulled in by a typing slip or an automatic\nsuggestion, and ships\nBuild system The machine that assembles your software is tampered with: what\nyour people checked is not what went out\nLong-lived\ntokens\nA stolen password belonging to one of your systems lets an\nattacker publish software as you\nAI tool or\nconnector\nAn unapproved add-on quietly writes code into your systems that\nnobody checked\nAn agent\nwith\nstanding\naccess\nAn AI assistant connected to your systems that can be given orders\nby the documents and web pages it reads, rather than by you. On\nthe leading 2026 industry list this is the top AI risk, and assistants\nacting beyond what they were allowed rose to third\nRoutes from Verizon DBIR 2026, IBM X-Force, Rubrik Zero Labs, Unit 42 and\nGoogle Threat Intelligence, Cloud Security Alliance and OWASP via CSO\nOnline. The ordering and grouping are the editor's. The first four strike code\nyou already run, whoever wrote it; the next five arrive from outside; the last\ntwo come with AI itself. Only the middle group is caught by knowing what\nyour software is made of.\nDisclosure. This feature is condensed from a longer analysis prepared by the editor. One widely cited figure in that analysis — more than 10,000 high- or critical-severity flaws\nfound in a month by Anthropic's Mythos preview and its Glasswing partners — is the company's own count, largely still under embargo and not independently verified, and\nAnthropic makes Claude, with which this newsletter is drafted. We state it here rather than build the argument on it.\n0 5 P E O P L E · P 2\nT H I S F O R T N I G H T F O R YO U R R O L E\n↑ Agenda\nCHIEF EXECUTIVE\nPersonal productivity is not profit. Ask for one number:\nwhat AI changed in the P&L this quarter, and which\nprocess was redesigned to make it happen.\nCFO\nMost reported AI returns are time saved, not cash\nreleased. Decide now whether saved hours convert\ninto capacity you will sell, or cost you will remove.\nCOO / RISK\nYour biggest AI exposure this fortnight is not a model.\nIt is the code already running your business — bought,\ninherited and borrowed alike. Pages 1–2.\nSALES & COMMERCIAL\nCustomer-side AI agents are reaching checkouts and\npayment rails. Decide whether yours accepts them\nbefore a competitor's does.\nCHRO\nOne large bank tied its AI programme to published\nworkforce principles and a funded skills plan, saying\ntechnology investment alone will not deliver capability.\nGENERAL COUNSEL\nEU synthetic-content labelling applies from 2 Dec, and\nan EU reporting duty for exploited flaws already\napplies. Both reach non-EU sellers.\nThe AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 2 of 6\n",
+    "blocks": [
+      {
+        "bbox": [
+          34.0,
+          28.7,
+          561.2,
+          52.1
+        ],
+        "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 2 O F 6\nThe AI Leadership Brief\n03 RISK · FEATURE (CONT.)"
+      },
+      {
+        "bbox": [
+          38.5,
+          70.4,
+          556.3,
+          79.7
+        ],
+        "text": "0 3 R I S K · P 2\nF E AT U R E C O N T I N U E D : W H AT I T C O S T S , A N D W H AT TO D O\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          40.7,
+          95.0,
+          191.5,
+          101.7
+        ],
+        "text": "THREE ATTACKS, AND WHAT THEY COST"
+      },
+      {
+        "bbox": [
+          40.7,
+          107.6,
+          62.1,
+          123.8
+        ],
+        "text": "16 Nov\n2026"
+      },
+      {
+        "bbox": [
+          81.8,
+          107.3,
+          289.5,
+          120.5
+        ],
+        "text": "An outside supplier’s own file was altered and served to visitors of about 178\norganisations. None of their own systems was touched"
+      },
+      {
+        "bbox": [
+          40.7,
+          126.3,
+          69.9,
+          143.3
+        ],
+        "text": "Feb–May\n2026"
+      },
+      {
+        "bbox": [
+          40.7,
+          126.0,
+          294.6,
+          214.2
+        ],
+        "text": "One group ran a campaign against the public libraries that businesses\ndownload software from. Google’s security researchers helped affected\ncustomers in at least 15 industries and 13 countries. In one poisoned building\nblock — reached indirectly by many AI systems — the attackers used an AI\nassistant to pick targets — recorded as one of the first times one was used to\nrun an attack of this kind\n2025\n~$1.4bn taken after malicious code reached the page customers see, by way\nof one developer’s own computer — the largest single theft of its kind\n77%\nof businesses had an incident in the previous 12 months caused by software\nthey did not write\n64%\nof passwords and keys found exposed in 2022 still worked in January 2026 —\na door left open tends to stay open for years"
+      },
+      {
+        "bbox": [
+          40.7,
+          219.4,
+          289.9,
+          244.3
+        ],
+        "text": "Cloud Security Alliance · Google Threat Intelligence · Snyk · Rubrik Zero Labs · Omdia\nvia Docker · GitGuardian. In each case the victims’ own developers wrote nothing\nwrong."
+      },
+      {
+        "bbox": [
+          40.7,
+          261.5,
+          190.4,
+          268.2
+        ],
+        "text": "EIGHT THINGS TO ASK FOR THIS MONTH"
+      },
+      {
+        "bbox": [
+          43.8,
+          272.8,
+          298.0,
+          442.3
+        ],
+        "text": "1. A list of what your software is made of. Every outside piece inside your products and\nsystems. If nobody can produce it this week, that is the finding\n2. Log-ins that cannot be tricked out of people — a physical key or an app, not a code\nby text — for everyone who can change your software, and short-lived passwords for\nthe machines that publish it\n3. A test every AI-written repair must pass before it goes live — one that fails before the\nrepair and passes after — plus a person reviewing anything touching payments, log-ins\nor safety\n4. A deadline, in hours not weeks, for installing fixes on anything facing the internet that\nis already being attacked — with a temporary shield where the system itself cannot be\nchanged — and a standing count of how many supplier fixes you are behind on today\n5. An approved list of AI tools and add-ons, with anything outside it blocked from being\ninstalled\n6. Someone testing you the way an attacker would, on a schedule, against everything of\nyours reachable from the internet. The flaw they find first is the one nobody inside\nthought to look for\n7. A search of your own code for passwords and short cuts left inside it, starting with\nthe systems your own people wrote — several times more likely to be holding one than\nanything public\n8. A clause in supplier contracts holding them to the same list and the same notification\ndeadline you are held to"
+      },
+      {
+        "bbox": [
+          40.7,
+          446.6,
+          150.0,
+          453.6
+        ],
+        "text": "Google, automated patching · Unit 42"
+      },
+      {
+        "bbox": [
+          40.7,
+          470.7,
+          154.2,
+          477.5
+        ],
+        "text": "A SEQUENCE A CXO CAN FUND"
+      },
+      {
+        "bbox": [
+          40.7,
+          482.3,
+          292.0,
+          554.7
+        ],
+        "text": "30 days\nProduce the list of what your software is made of. Put un-trickable log-ins on\neveryone who can change it. Rank by what is reachable in code you actually\nrun and known to be exploited, not by raw severity counts — that is what\nturns a four-figure list into a two-figure one. Name the executive who owns it.\n90 days\nPut the test in place so no AI-written repair goes live unchecked. Cut AI tools\nand add-ons down to an approved list. Rehearse the 24-hour European\nnotification once, as a drill.\n1 year\nHold suppliers to the same list and the same deadline in contract. Report to\nthe board how long you take to install fixes, next to the numbers you already\nreport."
+      },
+      {
+        "bbox": [
+          40.7,
+          559.1,
+          290.4,
+          575.1
+        ],
+        "text": "This sequence is the editor's. No organisation named in this feature has proposed or\nendorsed it."
+      },
+      {
+        "bbox": [
+          40.8,
+          591.7,
+          294.1,
+          614.0
+        ],
+        "text": "Closing the code gaps in this article? People Prime Worldwide provides code review\nsupport — then AI QA, security and governance, AI modelling, and AI data services. Onsite\nor remote. people-prime.com/aiml-tech-services · jay@people-prime.com"
+      },
+      {
+        "bbox": [
+          325.9,
+          95.0,
+          513.7,
+          101.7
+        ],
+        "text": "THE SIX KINDS OF CODE YOUR BUSINESS RUNS ON"
+      },
+      {
+        "bbox": [
+          325.9,
+          107.3,
+          356.7,
+          127.2
+        ],
+        "text": "The kit\nguarding\nyour doors"
+      },
+      {
+        "bbox": [
+          367.0,
+          107.3,
+          550.0,
+          154.2
+        ],
+        "text": "Firewalls, the equipment staff log in through from outside, and the\nsecurity tools themselves. These alone account for 22% of\nattacks that use a flaw, up almost eight-fold in a year, and they\nare the most trusted software you own — which is exactly why they\nare targeted. In one 2026 campaign the attackers got in through a\nwidely used security scanning tool and travelled onwards from\nthere"
+      },
+      {
+        "bbox": [
+          325.9,
+          156.8,
+          353.4,
+          177.5
+        ],
+        "text": "Your\noperating\nsystems"
+      },
+      {
+        "bbox": [
+          367.0,
+          156.8,
+          545.8,
+          177.5
+        ],
+        "text": "On every server, laptop and till. When a supplier ends support,\nsecurity updates stop altogether — and nearly 40% of the most-\ntargeted flaws of 2025 were in equipment already past that date"
+      },
+      {
+        "bbox": [
+          325.9,
+          180.0,
+          352.4,
+          193.2
+        ],
+        "text": "Your\ndatabase"
+      },
+      {
+        "bbox": [
+          367.0,
+          180.0,
+          535.5,
+          200.0
+        ],
+        "text": "Where customers, orders and payments live. The supplier\npublishes fixes on a schedule; until you install them the flaw is\npublic knowledge and your records are the prize"
+      },
+      {
+        "bbox": [
+          325.9,
+          202.5,
+          362.9,
+          222.5
+        ],
+        "text": "Applications\nyour own\npeople wrote"
+      },
+      {
+        "bbox": [
+          367.0,
+          202.5,
+          550.0,
+          222.5
+        ],
+        "text": "Often a decade old, written by staff who have left, understood by\nnobody still in the building. No supplier is issuing fixes for these —\nyou are the supplier, and usually nobody has been given the job"
+      },
+      {
+        "bbox": [
+          325.9,
+          225.0,
+          349.7,
+          245.0
+        ],
+        "text": "The free\nbuilding\nblocks"
+      },
+      {
+        "bbox": [
+          367.0,
+          225.0,
+          549.1,
+          251.7
+        ],
+        "text": "Small pieces of other people’s code pulled in automatically\nwhenever your software is assembled, inside your website, your\napps and the systems you sell. Nobody chose most of them one by\none"
+      },
+      {
+        "bbox": [
+          325.9,
+          254.3,
+          357.2,
+          267.5
+        ],
+        "text": "What AI\nwrites now"
+      },
+      {
+        "bbox": [
+          367.0,
+          254.3,
+          547.8,
+          274.2
+        ],
+        "text": "New code produced far faster than before, with a measured failure\nrate, plus the assistants and add-ons that write it — most often\ninstalled without anyone approving it"
+      },
+      {
+        "bbox": [
+          325.9,
+          279.4,
+          554.5,
+          313.3
+        ],
+        "text": "Door-equipment figures from SecurityWeek and CSO Online on the Verizon\nDBIR; the compromised security tool from Snyk; end-of-support from Acronis\nand Cisco. Which industries are most exposed is in the sector index on page\n3."
+      },
+      {
+        "bbox": [
+          325.9,
+          330.5,
+          533.9,
+          337.2
+        ],
+        "text": "ELEVEN WAYS THE CODE YOU RUN GETS COMPROMISED"
+      },
+      {
+        "bbox": [
+          325.9,
+          342.8,
+          352.5,
+          362.7
+        ],
+        "text": "Your own\nedge,\nprobed"
+      },
+      {
+        "bbox": [
+          367.0,
+          342.8,
+          546.9,
+          362.7
+        ],
+        "text": "The largest single category. An attacker examines whatever you\nhave facing the internet, finds a serious flaw nobody inside looked\nfor, and walks in. AI has made the looking cheap"
+      },
+      {
+        "bbox": [
+          325.9,
+          365.3,
+          362.8,
+          385.2
+        ],
+        "text": "A door\nsomeone left\nopen"
+      },
+      {
+        "bbox": [
+          367.0,
+          365.3,
+          550.9,
+          392.0
+        ],
+        "text": "A short cut left in during building — a test log-in, a password\nwritten into the code, a hidden way in for staff — and never taken\nout. No supplier warning and no fix, so none of your patching ever\ntouches it, and AI finds it as easily as your own people could have"
+      },
+      {
+        "bbox": [
+          325.9,
+          394.5,
+          359.1,
+          414.5
+        ],
+        "text": "A fix you\nwere given,\nunapplied"
+      },
+      {
+        "bbox": [
+          367.0,
+          394.5,
+          548.4,
+          421.2
+        ],
+        "text": "The supplier published the fix; you have not installed it. Their\nannouncement is what arms the attacker, who takes the fix apart\nto learn exactly what it repairs. The published flaw becomes a map\nto your systems — and the average business takes 43 days"
+      },
+      {
+        "bbox": [
+          325.9,
+          423.8,
+          354.2,
+          437.0
+        ],
+        "text": "A fix you\npublished"
+      },
+      {
+        "bbox": [
+          367.0,
+          423.8,
+          545.5,
+          437.0
+        ],
+        "text": "Your own fix, taken apart the same way — so publishing it starts a\nclock rather than stopping one"
+      },
+      {
+        "bbox": [
+          325.9,
+          439.5,
+          362.9,
+          460.2
+        ],
+        "text": "Someone\nelse's script\non your page"
+      },
+      {
+        "bbox": [
+          367.0,
+          439.5,
+          547.6,
+          467.0
+        ],
+        "text": "The tracking, chat or payment code your website loads from an\noutside supplier each time a customer visits. Nothing of yours has\nto change for this one — the supplier's file changes, and your\ncustomers get it"
+      },
+      {
+        "bbox": [
+          325.9,
+          469.5,
+          356.7,
+          482.7
+        ],
+        "text": "Maintainer\naccount"
+      },
+      {
+        "bbox": [
+          367.0,
+          469.5,
+          528.6,
+          482.7
+        ],
+        "text": "An attacker takes over the account of whoever looks after a\nbuilding block you rely on, and issues a poisoned update"
+      },
+      {
+        "bbox": [
+          325.9,
+          485.3,
+          353.0,
+          498.5
+        ],
+        "text": "Lookalike\npackage"
+      },
+      {
+        "bbox": [
+          367.0,
+          485.3,
+          543.7,
+          498.5
+        ],
+        "text": "A near-identical name is pulled in by a typing slip or an automatic\nsuggestion, and ships"
+      },
+      {
+        "bbox": [
+          325.9,
+          501.0,
+          546.8,
+          507.5
+        ],
+        "text": "Build system The machine that assembles your software is tampered with: what"
+      },
+      {
+        "bbox": [
+          367.0,
+          507.8,
+          480.5,
+          514.2
+        ],
+        "text": "your people checked is not what went out"
+      },
+      {
+        "bbox": [
+          325.9,
+          516.8,
+          356.5,
+          530.0
+        ],
+        "text": "Long-lived\ntokens"
+      },
+      {
+        "bbox": [
+          367.0,
+          516.8,
+          528.8,
+          530.0
+        ],
+        "text": "A stolen password belonging to one of your systems lets an\nattacker publish software as you"
+      },
+      {
+        "bbox": [
+          325.9,
+          532.5,
+          355.2,
+          545.7
+        ],
+        "text": "AI tool or\nconnector"
+      },
+      {
+        "bbox": [
+          367.0,
+          532.5,
+          544.4,
+          545.7
+        ],
+        "text": "An unapproved add-on quietly writes code into your systems that\nnobody checked"
+      },
+      {
+        "bbox": [
+          325.9,
+          548.3,
+          351.6,
+          575.0
+        ],
+        "text": "An agent\nwith\nstanding\naccess"
+      },
+      {
+        "bbox": [
+          367.0,
+          548.3,
+          550.0,
+          575.0
+        ],
+        "text": "An AI assistant connected to your systems that can be given orders\nby the documents and web pages it reads, rather than by you. On\nthe leading 2026 industry list this is the top AI risk, and assistants\nacting beyond what they were allowed rose to third"
+      },
+      {
+        "bbox": [
+          325.9,
+          580.1,
+          551.7,
+          632.1
+        ],
+        "text": "Routes from Verizon DBIR 2026, IBM X-Force, Rubrik Zero Labs, Unit 42 and\nGoogle Threat Intelligence, Cloud Security Alliance and OWASP via CSO\nOnline. The ordering and grouping are the editor's. The first four strike code\nyou already run, whoever wrote it; the next five arrive from outside; the last\ntwo come with AI itself. Only the middle group is caught by knowing what\nyour software is made of."
+      },
+      {
+        "bbox": [
+          34.0,
+          643.1,
+          545.1,
+          668.1
+        ],
+        "text": "Disclosure. This feature is condensed from a longer analysis prepared by the editor. One widely cited figure in that analysis — more than 10,000 high- or critical-severity flaws\nfound in a month by Anthropic's Mythos preview and its Glasswing partners — is the company's own count, largely still under embargo and not independently verified, and\nAnthropic makes Claude, with which this newsletter is drafted. We state it here rather than build the argument on it."
+      },
+      {
+        "bbox": [
+          38.5,
+          683.1,
+          556.3,
+          692.5
+        ],
+        "text": "0 5 P E O P L E · P 2\nT H I S F O R T N I G H T F O R YO U R R O L E\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          39.9,
+          707.9,
+          103.0,
+          714.4
+        ],
+        "text": "CHIEF EXECUTIVE"
+      },
+      {
+        "bbox": [
+          39.9,
+          717.5,
+          197.4,
+          740.1
+        ],
+        "text": "Personal productivity is not profit. Ask for one number:\nwhat AI changed in the P&L this quarter, and which\nprocess was redesigned to make it happen."
+      },
+      {
+        "bbox": [
+          217.9,
+          707.9,
+          231.7,
+          714.4
+        ],
+        "text": "CFO"
+      },
+      {
+        "bbox": [
+          217.9,
+          717.5,
+          366.0,
+          740.1
+        ],
+        "text": "Most reported AI returns are time saved, not cash\nreleased. Decide now whether saved hours convert\ninto capacity you will sell, or cost you will remove."
+      },
+      {
+        "bbox": [
+          395.9,
+          707.9,
+          434.8,
+          714.4
+        ],
+        "text": "COO / RISK"
+      },
+      {
+        "bbox": [
+          395.9,
+          717.5,
+          553.2,
+          740.1
+        ],
+        "text": "Your biggest AI exposure this fortnight is not a model.\nIt is the code already running your business — bought,\ninherited and borrowed alike. Pages 1–2."
+      },
+      {
+        "bbox": [
+          39.9,
+          758.2,
+          119.4,
+          764.7
+        ],
+        "text": "SALES & COMMERCIAL"
+      },
+      {
+        "bbox": [
+          39.9,
+          767.7,
+          192.8,
+          789.6
+        ],
+        "text": "Customer-side AI agents are reaching checkouts and\npayment rails. Decide whether yours accepts them\nbefore a competitor's does."
+      },
+      {
+        "bbox": [
+          217.9,
+          758.2,
+          237.3,
+          764.7
+        ],
+        "text": "CHRO"
+      },
+      {
+        "bbox": [
+          217.9,
+          767.7,
+          374.9,
+          789.6
+        ],
+        "text": "One large bank tied its AI programme to published\nworkforce principles and a funded skills plan, saying\ntechnology investment alone will not deliver capability."
+      },
+      {
+        "bbox": [
+          395.9,
+          758.2,
+          463.9,
+          764.7
+        ],
+        "text": "GENERAL COUNSEL"
+      },
+      {
+        "bbox": [
+          395.9,
+          767.7,
+          552.7,
+          789.6
+        ],
+        "text": "EU synthetic-content labelling applies from 2 Dec, and\nan EU reporting duty for exploited flaws already\napplies. Both reach non-EU sellers."
+      },
+      {
+        "bbox": [
+          34.0,
+          814.8,
+          561.3,
+          821.9
+        ],
+        "text": "The AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 2 of 6"
+      }
+    ],
+    "links": [
+      {
+        "from": [
+          521.2,
+          68.2,
+          561.0,
+          81.0
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          40.5,
+          219.0,
+          108.8,
+          226.5
+        ],
+        "text": "Cloud Security Alliance",
+        "uri": "https://labs.cloudsecurityalliance.org/research/csa-research-note-optimjack-optimizely-script-supply-chain-2/",
+        "page": null
+      },
+      {
+        "from": [
+          114.0,
+          219.0,
+          191.2,
+          226.5
+        ],
+        "text": "Google Threat Intelligence",
+        "uri": "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise",
+        "page": null
+      },
+      {
+        "from": [
+          196.5,
+          219.0,
+          210.8,
+          226.5
+        ],
+        "text": "Snyk",
+        "uri": "https://snyk.io/articles/poisoned-security-scanner-backdooring-litellm",
+        "page": null
+      },
+      {
+        "from": [
+          216.0,
+          219.0,
+          265.5,
+          226.5
+        ],
+        "text": "Rubrik Zero Labs",
+        "uri": "https://zerolabs.rubrik.com/reports/software-supply-chain-threat-landscape-2026-identity-crisis-code",
+        "page": null
+      },
+      {
+        "from": [
+          270.8,
+          219.0,
+          290.2,
+          226.5
+        ],
+        "text": "Omdia",
+        "uri": "https://www.docker.com/?p=92640",
+        "page": null
+      },
+      {
+        "from": [
+          40.5,
+          228.0,
+          72.0,
+          235.5
+        ],
+        "text": "via Docker",
+        "uri": "https://www.docker.com/?p=92640",
+        "page": null
+      },
+      {
+        "from": [
+          77.2,
+          228.0,
+          111.8,
+          235.5
+        ],
+        "text": "GitGuardian",
+        "uri": "https://blog.gitguardian.com/the-state-of-secrets-sprawl-2026/",
+        "page": null
+      },
+      {
+        "from": [
+          40.5,
+          446.2,
+          123.8,
+          453.8
+        ],
+        "text": "Google, automated patching",
+        "uri": "https://blog.google/security/from-finding-to-fixing-reducing-maintainer-burden-with-automated-patches/",
+        "page": null
+      },
+      {
+        "from": [
+          129.0,
+          446.2,
+          150.0,
+          453.8
+        ],
+        "text": "Unit 42",
+        "uri": "https://unit42.paloaltonetworks.com/monitoring-npm-supply-chain-attacks/",
+        "page": null
+      },
+      {
+        "from": [
+          71.2,
+          606.8,
+          177.0,
+          614.2
+        ],
+        "text": "people-prime.com/aiml-tech-services",
+        "uri": "https://www.people-prime.com/aiml-tech-services",
+        "page": null
+      },
+      {
+        "from": [
+          182.2,
+          606.8,
+          247.5,
+          614.2
+        ],
+        "text": "jay@people-prime.com",
+        "uri": "mailto:jay@people-prime.com",
+        "page": null
+      },
+      {
+        "from": [
+          413.2,
+          279.0,
+          453.8,
+          286.5
+        ],
+        "text": "SecurityWeek",
+        "uri": "https://www.securityweek.com/verizon-dbir-flags-major-patch-delays-on-vpns-edge-appliances/",
+        "page": null
+      },
+      {
+        "from": [
+          468.0,
+          279.0,
+          501.8,
+          286.5
+        ],
+        "text": "CSO Online",
+        "uri": "https://www.csoonline.com/article/3970094/cybercriminals-switch-up-their-top-initial-access-vectors-of-choice.html",
+        "page": null
+      },
+      {
+        "from": [
+          450.0,
+          288.0,
+          464.2,
+          295.5
+        ],
+        "text": "Snyk",
+        "uri": "https://snyk.io/articles/poisoned-security-scanner-backdooring-litellm",
+        "page": null
+      },
+      {
+        "from": [
+          530.2,
+          288.0,
+          552.8,
+          295.5
+        ],
+        "text": "Acronis",
+        "uri": "https://www.acronis.com/en/tru/posts/unsupported-windows-and-actively-exploited-vulnerabilities-in-small-business-it/",
+        "page": null
+      },
+      {
+        "from": [
+          338.2,
+          297.0,
+          355.5,
+          304.5
+        ],
+        "text": "Cisco",
+        "uri": "https://blogs.cisco.com/?p=488364",
+        "page": null
+      },
+      {
+        "from": [
+          363.0,
+          579.8,
+          417.8,
+          587.2
+        ],
+        "text": "Verizon DBIR 2026",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          421.5,
+          579.8,
+          458.2,
+          587.2
+        ],
+        "text": "IBM X-Force",
+        "uri": "https://www.ibm.com/think/premium/threat-intelligence-report-industry-trends",
+        "page": null
+      },
+      {
+        "from": [
+          461.2,
+          579.8,
+          511.5,
+          587.2
+        ],
+        "text": "Rubrik Zero Labs",
+        "uri": "https://zerolabs.rubrik.com/reports/software-supply-chain-threat-landscape-2026-identity-crisis-code",
+        "page": null
+      },
+      {
+        "from": [
+          514.5,
+          579.8,
+          536.2,
+          587.2
+        ],
+        "text": "Unit 42",
+        "uri": "https://unit42.paloaltonetworks.com/monitoring-npm-supply-chain-attacks/",
+        "page": null
+      },
+      {
+        "from": [
+          326.2,
+          588.8,
+          402.8,
+          596.2
+        ],
+        "text": "Google Threat Intelligence",
+        "uri": "https://cloud.google.com/blog/topics/threat-intelligence/mitigation-guidance-for-supply-chain-compromise",
+        "page": null
+      },
+      {
+        "from": [
+          406.5,
+          588.8,
+          474.8,
+          596.2
+        ],
+        "text": "Cloud Security Alliance",
+        "uri": "https://labs.cloudsecurityalliance.org/research/csa-research-note-optimjack-optimizely-script-supply-chain-2/",
+        "page": null
+      },
+      {
+        "from": [
+          489.0,
+          588.8,
+          537.0,
+          596.2
+        ],
+        "text": "OWASP via CSO",
+        "uri": "https://www.csoonline.com/article/3698533/owasp-lists-10-most-critical-large-language-model-vulnerabilities.html",
+        "page": null
+      },
+      {
+        "from": [
+          326.2,
+          597.8,
+          344.2,
+          605.2
+        ],
+        "text": "Online",
+        "uri": "https://www.csoonline.com/article/3698533/owasp-lists-10-most-critical-large-language-model-vulnerabilities.html",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          681.0,
+          561.0,
+          693.8
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      }
+    ]
+  },
+  {
+    "page": 3,
+    "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 3 O F 6\nThe AI Leadership Brief\n01 GROWTH · SECTOR INDEX\n0 1 G R OW T H · P 3\nS E C TO R I N D E X · 2 3 I N D U S T R I E S\n↑ Agenda\nTwenty-three sectors are swept each edition against nine item types, adoption included. A row tagged UNQUALIFIED rests on trade or secondary reporting we could not trace to a\nfirst-party release: it is published so the sector is covered, and should be weighed as weaker than the rest of the issue.\nSECTOR\nTHIS FORTNIGHT\nSOURCE\n01\nBanking\nCommonwealth Bank said on 18 Nov it has put a five-agent AI system into its cyber defence, turning threat intelligence into\naction in minutes, and is making an AI security tool free to Australian businesses. Its security chief said the bank slowed some\nbusiness development to accelerate vulnerability remediation.\nCommBank\n02\nMortgage & lending\nUNQUALIFIED\nA real-estate finance company said on 10 Nov it would launch an AI platform to automate debt-service-coverage\nlending workflows before year end. A stated plan, not a deployment, and the launch date had not passed at our deadline.\nACCESS Newswire\n03\nInsurance\nUNQUALIFIED\nCalifornia's insurance department is surveying insurers on how they deploy AI, how they govern it and how far\nthey depend on third-party vendors. Reported 19 Nov; we could not open the department's own notice.\nInsurance AI brief\n04\nCapital markets & asset\nmgmt\nUNQUALIFIED\nHM Treasury reappointed two Financial Services AI Champions through July 2027 on 25 Nov, to carry the UK's\nfinancial-services AI adoption plan into scaled deployment. Reported by a single outlet.\nCASRAI\n05\nHealthcare providers\nUNQUALIFIED\nGreat Ormond Street Hospital, with Hyland and AWS, announced an agentic AI programme described as a first in\nan NHS hospital, reported 26 Nov. Separately, EU and Northern Ireland rules set 28 Nov as a hard date for certain AI-enabled\nmedical device registrations.\nDaily brief · Nelson\nAdvisors\n06\nPharma & life sciences\nUNQUALIFIED\nIsomorphic Labs raised a $5bn Series C on 17 Nov for AI drug design, co-led by Greenoaks and Sequoia Capital\nwith Alphabet among backers. The largest AI round of the fortnight; we used a funding record, not the company's release.\nFunding record\n07\nManufacturing &\nindustrials\nManufacturing remained the most-attacked sector for a fifth year, at 27.7% of incidents, in IBM's 2026 threat report, with public-\nfacing applications the common entry point.\nIBM X-Force 2026\n08\nAutomotive & mobility\nBEFORE THIS PERIOD\nJan 2026. Audi said it was scaling AI across production and logistics, moving factory control to its own\ncloud platform: a weld-spatter detection system heading for series production at six plants, and a system that watches\nproduction steps in real time and flags faults early.\nAudi\n09\nRetail & e-commerce\nWesfarmers and Myer chief executives told a bank-hosted AI conference on 19 Nov that the gains come from redesigning how\nwork is done, not from adoption alone. Retail sits alongside energy and telecoms in that panel.\nCommBank\n10\nConsumer goods\nBEFORE THIS PERIOD\nFeb–Jun 2026. Unilever signed a five-year partnership with Google Cloud covering brand discovery and\nagentic commerce, and scaled AI-driven digital twins across its factories with Accenture. It reports a 10% capacity increase at\nits Raeford, North Carolina plant from that work.\nUnilever · CIO Dive\n11\nEnergy & utilities\nOrigin Energy's chief executive joined the 19 Nov panel on converting AI adoption into productivity. CommBank's chief economist\nframed the stake as real wages and living standards rather than cost savings alone.\nCommBank\n12\nOil, gas & chemicals\nBEFORE THIS PERIOD\nUNQUALIFIED\nJul 2026. Equinor was reported as having realised more than $330M of value from AI in\nindustrial processes since 2020, $130M of it in 2025, mostly from conventional machine learning on operational data rather\nthan newer tools.\nAs reported\n13\nTelecommunications\nDeutsche Telekom's T.Capital fund put €100M into Mistral AI on 21 Nov, described as a first step toward giving German\nbusinesses and public bodies access to European AI. Telstra's chief executive separately joined the 19 Nov productivity panel.\nFunding record ·\nCommBank\n14\nMedia & entertainment\nBEFORE THIS PERIOD\nUNQUALIFIED\n2026. Disney agreed a $1bn investment deal with OpenAI, and Netflix was reported to\nhave used generative AI on 300 titles during the year. Trade reporting; we could not open either company’s own announcement.\nIBC\n15\nTechnology & software\nAWS introduced controls for running AI agents in isolated environments and a trusted-access API with enterprise safeguards,\nannounced 24 Nov. Google separately set a deadline for Workspace agents to move to a common tool protocol.\nAWS, as listed ·\nDaily brief\n16\nSemiconductors &\nhardware\nMicrosoft activated its first AMD Helios rack-scale system in a research lab, AMD said on 28 Nov: liquid-cooled, 72 GPUs, 31TB\nof high-bandwidth memory, aimed at inference and slated for wider Azure use. Dell raised its fiscal 2027 revenue forecast to\n$202bn on AI server demand.\nAMD, as relayed ·\nDell, as listed\n17\nProfessional & legal\nservices\nBEFORE THIS PERIOD\nJun 2026. Deloitte Legal surveyed 121 senior legal leaders and found 61% of legal departments in active\nAI deployment and 10% saying it is fully embedded, with pressure building on law firms to change how they price work.\nDeloitte\n18\nLogistics & supply chain\nUNQUALIFIED\nThe halt on shipments of AI servers to Malaysia, Singapore, Thailand and Indonesia is the fortnight’s clearest AI\nsupply-chain effect, with Dell and Supermicro said to have notified buyers there. Financial Times via Reuters, reaching us\nthrough a daily brief.\nFT via Reuters, as\nrelayed\n19\nConstruction & real estate\nUNQUALIFIED\nPromise Robotics closed a C$40M (about US$28M) Series B led by White Star Capital, reported 18 Nov, to\nexpand automated homebuilding capacity in North America. Below our $100M investments threshold, carried here as sector\nadoption.\nIn Business\nPhoenix\n20\nAgriculture\nUNQUALIFIED\nA farm-machinery maker's harvest automation and the USDA's use of AI and satellite data to modernise\nagricultural statistics were discussed at a farm broadcasters' convention, reported 28 Nov. Conference reporting, not a company\nrelease.\nFarm Progress\n21\nLivestock & herd\nmanagement\nBEFORE THIS PERIOD\n10–13 Nov 2026. GEA showed DairyNet Intelligence at EuroTier, an AI assistant for its herd management\nsystem that pulls together health data on individual animals. Its CattleEye unit scores cows for lameness from video and covers\nmore than 200,000 animals, with Danone and Arla among users.\nGEA · Fortune\n22\nFood & beverages\nBEFORE THIS PERIOD\nUNQUALIFIED\nJul 2026. Mondelēz was reported to be using AI to formulate products and steer\ncampaigns, compressing development timelines that once ran into years — the same shift reported at Procter & Gamble and\nUnilever.\nThe Next Web\n23\nPublic sector, defence &\neducation\nThe European Commission published a draft fundamental-rights impact assessment template under Article 27 of the AI Act on 16\nNov; its AI Board met on 18 Nov. A check of the Commission's list on 25 Nov found no publicly announced fine against any model\nprovider.\nRegulation weekly ·\nAI Act status\n0 2 C O S T · P 3\nK E Y N U M B E R S\n↑ Agenda\n31%\nof breaches began\nwith exploiting a\nsoftware flaw — now\nthe top route, ahead\nof stolen credentials\nat 13% Verizon DBIR\n2026\n48%\nof breaches involved\na third party, up from\n30% a year earlier\nVerizon DBIR 2026\n43 days\nmedian time to fully\npatch, up from 32 —\nwhile attackers move\nin minutes\nSecurityWeek\n38–44%\nof AI-generated code\ntasks produced an\nexploitable flaw in one\nvendor's 2026 tests\n— its own benchmark\nVeracode\n6%\nof companies say AI is\nfundamentally\nchanging their\nbusiness, against 80%\nof individuals\nreporting personal\ngains McKinsey, as\nquoted\n$5bn\nraised by one AI drug-\ndesign company on 17\nNov, the fortnight's\nlargest round Funding\nrecord\nEvery sector shows its own source. Seven sectors produced no qualifying item inside 16–30 Nov; rather than leave them blank they carry an earlier, sourced item, tagged\nBEFORE THIS PERIOD\n with its date. Those are context, not news of the fortnight.\nThe AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 3 of 6\n",
+    "blocks": [
+      {
+        "bbox": [
+          34.0,
+          28.7,
+          561.3,
+          52.1
+        ],
+        "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 3 O F 6\nThe AI Leadership Brief\n01 GROWTH · SECTOR INDEX"
+      },
+      {
+        "bbox": [
+          38.5,
+          70.4,
+          556.3,
+          79.7
+        ],
+        "text": "0 1 G R OW T H · P 3\nS E C TO R I N D E X · 2 3 I N D U S T R I E S\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          90.5,
+          552.9,
+          104.8
+        ],
+        "text": "Twenty-three sectors are swept each edition against nine item types, adoption included. A row tagged UNQUALIFIED rests on trade or secondary reporting we could not trace to a\nfirst-party release: it is published so the sector is covered, and should be weighed as weaker than the rest of the issue."
+      },
+      {
+        "bbox": [
+          47.7,
+          108.0,
+          528.9,
+          114.4
+        ],
+        "text": "SECTOR\nTHIS FORTNIGHT\nSOURCE"
+      },
+      {
+        "bbox": [
+          34.0,
+          119.9,
+          485.8,
+          141.5
+        ],
+        "text": "01\nBanking\nCommonwealth Bank said on 18 Nov it has put a five-agent AI system into its cyber defence, turning threat intelligence into\naction in minutes, and is making an AI security tool free to Australian businesses. Its security chief said the bank slowed some\nbusiness development to accelerate vulnerability remediation."
+      },
+      {
+        "bbox": [
+          501.1,
+          119.9,
+          533.4,
+          126.5
+        ],
+        "text": "CommBank"
+      },
+      {
+        "bbox": [
+          34.0,
+          144.6,
+          492.4,
+          159.5
+        ],
+        "text": "02\nMortgage & lending\nUNQUALIFIED\nA real-estate finance company said on 10 Nov it would launch an AI platform to automate debt-service-coverage\nlending workflows before year end. A stated plan, not a deployment, and the launch date had not passed at our deadline."
+      },
+      {
+        "bbox": [
+          501.1,
+          144.6,
+          554.3,
+          151.3
+        ],
+        "text": "ACCESS Newswire"
+      },
+      {
+        "bbox": [
+          34.0,
+          163.4,
+          486.1,
+          178.3
+        ],
+        "text": "03\nInsurance\nUNQUALIFIED\nCalifornia's insurance department is surveying insurers on how they deploy AI, how they govern it and how far\nthey depend on third-party vendors. Reported 19 Nov; we could not open the department's own notice."
+      },
+      {
+        "bbox": [
+          501.1,
+          163.4,
+          550.9,
+          170.0
+        ],
+        "text": "Insurance AI brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          182.1,
+          115.9,
+          196.3
+        ],
+        "text": "04\nCapital markets & asset\nmgmt"
+      },
+      {
+        "bbox": [
+          132.7,
+          182.9,
+          488.1,
+          197.0
+        ],
+        "text": "UNQUALIFIED\nHM Treasury reappointed two Financial Services AI Champions through July 2027 on 25 Nov, to carry the UK's\nfinancial-services AI adoption plan into scaled deployment. Reported by a single outlet."
+      },
+      {
+        "bbox": [
+          501.1,
+          182.1,
+          522.7,
+          188.7
+        ],
+        "text": "CASRAI"
+      },
+      {
+        "bbox": [
+          34.0,
+          200.9,
+          493.0,
+          223.3
+        ],
+        "text": "05\nHealthcare providers\nUNQUALIFIED\nGreat Ormond Street Hospital, with Hyland and AWS, announced an agentic AI programme described as a first in\nan NHS hospital, reported 26 Nov. Separately, EU and Northern Ireland rules set 28 Nov as a hard date for certain AI-enabled\nmedical device registrations."
+      },
+      {
+        "bbox": [
+          501.1,
+          200.9,
+          554.3,
+          215.0
+        ],
+        "text": "Daily brief · Nelson\nAdvisors"
+      },
+      {
+        "bbox": [
+          34.0,
+          227.1,
+          490.1,
+          242.0
+        ],
+        "text": "06\nPharma & life sciences\nUNQUALIFIED\nIsomorphic Labs raised a $5bn Series C on 17 Nov for AI drug design, co-led by Greenoaks and Sequoia Capital\nwith Alphabet among backers. The largest AI round of the fortnight; we used a funding record, not the company's release."
+      },
+      {
+        "bbox": [
+          501.1,
+          227.1,
+          543.6,
+          233.8
+        ],
+        "text": "Funding record"
+      },
+      {
+        "bbox": [
+          34.0,
+          245.9,
+          96.1,
+          260.0
+        ],
+        "text": "07\nManufacturing &\nindustrials"
+      },
+      {
+        "bbox": [
+          132.7,
+          245.9,
+          492.0,
+          260.0
+        ],
+        "text": "Manufacturing remained the most-attacked sector for a fifth year, at 27.7% of incidents, in IBM's 2026 threat report, with public-\nfacing applications the common entry point."
+      },
+      {
+        "bbox": [
+          501.1,
+          245.9,
+          552.4,
+          252.5
+        ],
+        "text": "IBM X-Force 2026"
+      },
+      {
+        "bbox": [
+          34.0,
+          263.1,
+          485.1,
+          285.5
+        ],
+        "text": "08\nAutomotive & mobility\nBEFORE THIS PERIOD\nJan 2026. Audi said it was scaling AI across production and logistics, moving factory control to its own\ncloud platform: a weld-spatter detection system heading for series production at six plants, and a system that watches\nproduction steps in real time and flags faults early."
+      },
+      {
+        "bbox": [
+          501.1,
+          263.1,
+          513.8,
+          269.8
+        ],
+        "text": "Audi"
+      },
+      {
+        "bbox": [
+          34.0,
+          289.4,
+          487.0,
+          303.5
+        ],
+        "text": "09\nRetail & e-commerce\nWesfarmers and Myer chief executives told a bank-hosted AI conference on 19 Nov that the gains come from redesigning how\nwork is done, not from adoption alone. Retail sits alongside energy and telecoms in that panel."
+      },
+      {
+        "bbox": [
+          501.1,
+          289.4,
+          533.4,
+          296.0
+        ],
+        "text": "CommBank"
+      },
+      {
+        "bbox": [
+          34.0,
+          307.4,
+          489.3,
+          329.8
+        ],
+        "text": "10\nConsumer goods\nBEFORE THIS PERIOD\nFeb–Jun 2026. Unilever signed a five-year partnership with Google Cloud covering brand discovery and\nagentic commerce, and scaled AI-driven digital twins across its factories with Accenture. It reports a 10% capacity increase at\nits Raeford, North Carolina plant from that work."
+      },
+      {
+        "bbox": [
+          501.1,
+          307.4,
+          553.8,
+          314.0
+        ],
+        "text": "Unilever · CIO Dive"
+      },
+      {
+        "bbox": [
+          34.0,
+          333.6,
+          495.4,
+          347.8
+        ],
+        "text": "11\nEnergy & utilities\nOrigin Energy's chief executive joined the 19 Nov panel on converting AI adoption into productivity. CommBank's chief economist\nframed the stake as real wages and living standards rather than cost savings alone."
+      },
+      {
+        "bbox": [
+          501.1,
+          333.6,
+          533.4,
+          340.3
+        ],
+        "text": "CommBank"
+      },
+      {
+        "bbox": [
+          34.0,
+          351.6,
+          489.6,
+          373.3
+        ],
+        "text": "12\nOil, gas & chemicals\nBEFORE THIS PERIOD\nUNQUALIFIED\nJul 2026. Equinor was reported as having realised more than $330M of value from AI in\nindustrial processes since 2020, $130M of it in 2025, mostly from conventional machine learning on operational data rather\nthan newer tools."
+      },
+      {
+        "bbox": [
+          501.1,
+          351.6,
+          534.1,
+          358.3
+        ],
+        "text": "As reported"
+      },
+      {
+        "bbox": [
+          34.0,
+          377.1,
+          486.7,
+          391.3
+        ],
+        "text": "13\nTelecommunications\nDeutsche Telekom's T.Capital fund put €100M into Mistral AI on 21 Nov, described as a first step toward giving German\nbusinesses and public bodies access to European AI. Telstra's chief executive separately joined the 19 Nov productivity panel."
+      },
+      {
+        "bbox": [
+          501.1,
+          377.1,
+          547.0,
+          391.3
+        ],
+        "text": "Funding record ·\nCommBank"
+      },
+      {
+        "bbox": [
+          34.0,
+          395.1,
+          491.7,
+          410.0
+        ],
+        "text": "14\nMedia & entertainment\nBEFORE THIS PERIOD\nUNQUALIFIED\n2026. Disney agreed a $1bn investment deal with OpenAI, and Netflix was reported to\nhave used generative AI on 300 titles during the year. Trade reporting; we could not open either company’s own announcement."
+      },
+      {
+        "bbox": [
+          501.1,
+          395.1,
+          510.9,
+          401.7
+        ],
+        "text": "IBC"
+      },
+      {
+        "bbox": [
+          34.0,
+          413.9,
+          483.8,
+          428.0
+        ],
+        "text": "15\nTechnology & software\nAWS introduced controls for running AI agents in isolated environments and a trusted-access API with enterprise safeguards,\nannounced 24 Nov. Google separately set a deadline for Workspace agents to move to a common tool protocol."
+      },
+      {
+        "bbox": [
+          501.1,
+          413.9,
+          544.4,
+          428.0
+        ],
+        "text": "AWS, as listed ·\nDaily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          431.9,
+          100.8,
+          446.0
+        ],
+        "text": "16\nSemiconductors &\nhardware"
+      },
+      {
+        "bbox": [
+          132.7,
+          431.9,
+          489.3,
+          453.5
+        ],
+        "text": "Microsoft activated its first AMD Helios rack-scale system in a research lab, AMD said on 28 Nov: liquid-cooled, 72 GPUs, 31TB\nof high-bandwidth memory, aimed at inference and slated for wider Azure use. Dell raised its fiscal 2027 revenue forecast to\n$202bn on AI server demand."
+      },
+      {
+        "bbox": [
+          501.1,
+          431.9,
+          550.1,
+          446.0
+        ],
+        "text": "AMD, as relayed ·\nDell, as listed"
+      },
+      {
+        "bbox": [
+          34.0,
+          457.4,
+          104.7,
+          471.5
+        ],
+        "text": "17\nProfessional & legal\nservices"
+      },
+      {
+        "bbox": [
+          132.7,
+          458.1,
+          491.5,
+          472.3
+        ],
+        "text": "BEFORE THIS PERIOD\nJun 2026. Deloitte Legal surveyed 121 senior legal leaders and found 61% of legal departments in active\nAI deployment and 10% saying it is fully embedded, with pressure building on law firms to change how they price work."
+      },
+      {
+        "bbox": [
+          501.1,
+          457.4,
+          522.4,
+          464.0
+        ],
+        "text": "Deloitte"
+      },
+      {
+        "bbox": [
+          34.0,
+          476.1,
+          488.4,
+          497.8
+        ],
+        "text": "18\nLogistics & supply chain\nUNQUALIFIED\nThe halt on shipments of AI servers to Malaysia, Singapore, Thailand and Indonesia is the fortnight’s clearest AI\nsupply-chain effect, with Dell and Supermicro said to have notified buyers there. Financial Times via Reuters, reaching us\nthrough a daily brief."
+      },
+      {
+        "bbox": [
+          501.1,
+          476.1,
+          551.2,
+          489.5
+        ],
+        "text": "FT via Reuters, as\nrelayed"
+      },
+      {
+        "bbox": [
+          34.0,
+          501.6,
+          480.4,
+          524.0
+        ],
+        "text": "19\nConstruction & real estate\nUNQUALIFIED\nPromise Robotics closed a C$40M (about US$28M) Series B led by White Star Capital, reported 18 Nov, to\nexpand automated homebuilding capacity in North America. Below our $100M investments threshold, carried here as sector\nadoption."
+      },
+      {
+        "bbox": [
+          501.1,
+          501.6,
+          533.1,
+          515.8
+        ],
+        "text": "In Business\nPhoenix"
+      },
+      {
+        "bbox": [
+          34.0,
+          527.9,
+          494.1,
+          550.3
+        ],
+        "text": "20\nAgriculture\nUNQUALIFIED\nA farm-machinery maker's harvest automation and the USDA's use of AI and satellite data to modernise\nagricultural statistics were discussed at a farm broadcasters' convention, reported 28 Nov. Conference reporting, not a company\nrelease."
+      },
+      {
+        "bbox": [
+          501.1,
+          527.9,
+          542.0,
+          534.5
+        ],
+        "text": "Farm Progress"
+      },
+      {
+        "bbox": [
+          34.0,
+          554.1,
+          95.8,
+          568.3
+        ],
+        "text": "21\nLivestock & herd\nmanagement"
+      },
+      {
+        "bbox": [
+          132.7,
+          554.9,
+          488.6,
+          576.5
+        ],
+        "text": "BEFORE THIS PERIOD\n10–13 Nov 2026. GEA showed DairyNet Intelligence at EuroTier, an AI assistant for its herd management\nsystem that pulls together health data on individual animals. Its CattleEye unit scores cows for lameness from video and covers\nmore than 200,000 animals, with Danone and Arla among users."
+      },
+      {
+        "bbox": [
+          501.1,
+          554.1,
+          539.8,
+          560.8
+        ],
+        "text": "GEA · Fortune"
+      },
+      {
+        "bbox": [
+          34.0,
+          580.4,
+          480.3,
+          602.0
+        ],
+        "text": "22\nFood & beverages\nBEFORE THIS PERIOD\nUNQUALIFIED\nJul 2026. Mondelēz was reported to be using AI to formulate products and steer\ncampaigns, compressing development timelines that once ran into years — the same shift reported at Procter & Gamble and\nUnilever."
+      },
+      {
+        "bbox": [
+          501.1,
+          580.4,
+          541.0,
+          587.0
+        ],
+        "text": "The Next Web"
+      },
+      {
+        "bbox": [
+          34.0,
+          605.9,
+          117.7,
+          620.0
+        ],
+        "text": "23\nPublic sector, defence &\neducation"
+      },
+      {
+        "bbox": [
+          132.7,
+          605.9,
+          494.9,
+          627.5
+        ],
+        "text": "The European Commission published a draft fundamental-rights impact assessment template under Article 27 of the AI Act on 16\nNov; its AI Board met on 18 Nov. A check of the Commission's list on 25 Nov found no publicly announced fine against any model\nprovider."
+      },
+      {
+        "bbox": [
+          501.1,
+          605.9,
+          555.5,
+          620.0
+        ],
+        "text": "Regulation weekly ·\nAI Act status"
+      },
+      {
+        "bbox": [
+          38.5,
+          643.4,
+          556.3,
+          652.7
+        ],
+        "text": "0 2 C O S T · P 3\nK E Y N U M B E R S\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          42.7,
+          671.2,
+          62.8,
+          683.4
+        ],
+        "text": "31%"
+      },
+      {
+        "bbox": [
+          42.7,
+          685.1,
+          104.3,
+          746.0
+        ],
+        "text": "of breaches began\nwith exploiting a\nsoftware flaw — now\nthe top route, ahead\nof stolen credentials\nat 13% Verizon DBIR\n2026"
+      },
+      {
+        "bbox": [
+          131.4,
+          671.2,
+          151.6,
+          683.4
+        ],
+        "text": "48%"
+      },
+      {
+        "bbox": [
+          131.4,
+          685.1,
+          193.0,
+          719.1
+        ],
+        "text": "of breaches involved\na third party, up from\n30% a year earlier\nVerizon DBIR 2026"
+      },
+      {
+        "bbox": [
+          220.1,
+          671.2,
+          254.0,
+          683.4
+        ],
+        "text": "43 days"
+      },
+      {
+        "bbox": [
+          220.1,
+          685.1,
+          281.8,
+          728.1
+        ],
+        "text": "median time to fully\npatch, up from 32 —\nwhile attackers move\nin minutes\nSecurityWeek"
+      },
+      {
+        "bbox": [
+          308.9,
+          671.2,
+          345.5,
+          683.4
+        ],
+        "text": "38–44%"
+      },
+      {
+        "bbox": [
+          308.9,
+          685.1,
+          374.3,
+          737.1
+        ],
+        "text": "of AI-generated code\ntasks produced an\nexploitable flaw in one\nvendor's 2026 tests\n— its own benchmark\nVeracode"
+      },
+      {
+        "bbox": [
+          397.6,
+          671.2,
+          412.2,
+          683.4
+        ],
+        "text": "6%"
+      },
+      {
+        "bbox": [
+          397.6,
+          685.1,
+          463.8,
+          755.1
+        ],
+        "text": "of companies say AI is\nfundamentally\nchanging their\nbusiness, against 80%\nof individuals\nreporting personal\ngains McKinsey, as\nquoted"
+      },
+      {
+        "bbox": [
+          486.3,
+          671.2,
+          508.3,
+          683.4
+        ],
+        "text": "$5bn"
+      },
+      {
+        "bbox": [
+          486.3,
+          685.1,
+          551.7,
+          728.1
+        ],
+        "text": "raised by one AI drug-\ndesign company on 17\nNov, the fortnight's\nlargest round Funding\nrecord"
+      },
+      {
+        "bbox": [
+          34.0,
+          768.4,
+          540.0,
+          775.3
+        ],
+        "text": "Every sector shows its own source. Seven sectors produced no qualifying item inside 16–30 Nov; rather than leave them blank they carry an earlier, sourced item, tagged"
+      },
+      {
+        "bbox": [
+          36.7,
+          776.6,
+          269.9,
+          783.6
+        ],
+        "text": "BEFORE THIS PERIOD\n with its date. Those are context, not news of the fortnight."
+      },
+      {
+        "bbox": [
+          34.0,
+          814.8,
+          561.3,
+          821.9
+        ],
+        "text": "The AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 3 of 6"
+      }
+    ],
+    "links": [
+      {
+        "from": [
+          521.2,
+          68.2,
+          561.0,
+          81.0
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          501.0,
+          119.2,
+          533.2,
+          126.8
+        ],
+        "text": "CommBank",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/commbank-agentic-shield-ai-cyber-defence.html",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          144.0,
+          554.2,
+          151.5
+        ],
+        "text": "ACCESS Newswire",
+        "uri": "https://www.accessnewswire.com/newsroom",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          162.8,
+          551.2,
+          170.2
+        ],
+        "text": "Insurance AI brief",
+        "uri": "https://www.bevaya.ai/blog/november-2026-insurance-ai-trends-highlights",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          181.5,
+          522.8,
+          189.0
+        ],
+        "text": "CASRAI",
+        "uri": "https://casrai.org/news/hm-treasury-reappoints-ai-champions-financial-services-research-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          200.2,
+          529.5,
+          207.8
+        ],
+        "text": "Daily brief",
+        "uri": "https://riorundown.substack.com/p/ai-news-nov-26-2026-agentic-ai-infrastructure",
+        "page": null
+      },
+      {
+        "from": [
+          534.8,
+          200.2,
+          554.2,
+          207.8
+        ],
+        "text": "Nelson",
+        "uri": "https://www.healthcare.digital/single-post/nelson-advisors-this-week-in-european-healthtech-medtech-and-health-ai-27th-november-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          207.8,
+          525.8,
+          215.2
+        ],
+        "text": "Advisors",
+        "uri": "https://www.healthcare.digital/single-post/nelson-advisors-this-week-in-european-healthtech-medtech-and-health-ai-27th-november-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          226.5,
+          543.8,
+          234.0
+        ],
+        "text": "Funding record",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          245.2,
+          552.0,
+          252.8
+        ],
+        "text": "IBM X-Force 2026",
+        "uri": "https://www.ibm.com/think/premium/threat-intelligence-report-industry-trends",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          262.5,
+          513.8,
+          270.0
+        ],
+        "text": "Audi",
+        "uri": "https://www.audi.com/en/media-releases/audi-scales-up-deployment-of-artificial-intelligence-in-production-17002",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          288.8,
+          533.2,
+          296.2
+        ],
+        "text": "CommBank",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-10-takeaways-turning-ambition-into-impact.html",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          306.8,
+          524.2,
+          314.2
+        ],
+        "text": "Unilever",
+        "uri": "https://www.unilever.com/news/press-and-media/press-releases/2026/google-cloud-partnership-pioneers-next-generation-of-consumer-goods-technologies/",
+        "page": null
+      },
+      {
+        "from": [
+          529.5,
+          306.8,
+          553.5,
+          314.2
+        ],
+        "text": "CIO Dive",
+        "uri": "https://www.ciodive.com/news/unilever-tailors-ai-focus-business-outcomes/832799/?.tsrc=rss",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          333.0,
+          533.2,
+          340.5
+        ],
+        "text": "CommBank",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-australia-productivity-business-redesign.html",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          351.0,
+          534.0,
+          358.5
+        ],
+        "text": "As reported",
+        "uri": "https://virtasant.com/ai-today/inside-how-shell-and-chevron-use-ai-in-industrial-automation",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          376.5,
+          543.8,
+          384.0
+        ],
+        "text": "Funding record",
+        "uri": "https://app.fundz.net/fundings/mistral-ai-funding-round-series-d-f917ad",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          384.0,
+          533.2,
+          391.5
+        ],
+        "text": "CommBank",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-australia-productivity-business-redesign.html",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          394.5,
+          510.8,
+          402.0
+        ],
+        "text": "IBC",
+        "uri": "https://www.ibc.org/artificial-intelligence/genai",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          413.2,
+          540.8,
+          420.8
+        ],
+        "text": "AWS, as listed",
+        "uri": "https://dailyartifact.ai/tags/enterprise-ai",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          420.8,
+          529.5,
+          428.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          431.2,
+          546.8,
+          438.8
+        ],
+        "text": "AMD, as relayed",
+        "uri": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          438.8,
+          538.5,
+          446.2
+        ],
+        "text": "Dell, as listed",
+        "uri": "https://dailyartifact.ai/tags/enterprise-ai",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          456.8,
+          522.8,
+          464.2
+        ],
+        "text": "Deloitte",
+        "uri": "https://www.deloitte.com/uk/en/about/press-room/ai-set-to-reshape-legal-work-law-firm-pricing-and-legal-careers.html",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          475.5,
+          551.2,
+          483.0
+        ],
+        "text": "FT via Reuters, as",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          482.2,
+          522.0,
+          489.8
+        ],
+        "text": "relayed",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          501.0,
+          533.2,
+          508.5
+        ],
+        "text": "In Business",
+        "uri": "https://inbusinessphx.com/technology-innovation/ai-homebuilding-firm-raises-28m-following-phoenix-factory-announcement",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          508.5,
+          523.5,
+          516.0
+        ],
+        "text": "Phoenix",
+        "uri": "https://inbusinessphx.com/technology-innovation/ai-homebuilding-firm-raises-28m-following-phoenix-factory-announcement",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          527.2,
+          542.2,
+          534.8
+        ],
+        "text": "Farm Progress",
+        "uri": "https://www.farmprogress.com/week-agribusiness/this-week-in-agribusiness-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          553.5,
+          513.0,
+          561.0
+        ],
+        "text": "GEA",
+        "uri": "https://www.gea.com/ar/news/trade-press/2026/dairynet-intelligence-digital-herd-management/",
+        "page": null
+      },
+      {
+        "from": [
+          518.2,
+          553.5,
+          540.0,
+          561.0
+        ],
+        "text": "Fortune",
+        "uri": "https://fortune.com/2025/06/26/ai-farming-cows-cattleeye-health-environment/",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          579.8,
+          540.8,
+          587.2
+        ],
+        "text": "The Next Web",
+        "uri": "https://thenextweb.com/news/consumer-products-ai-makeover-shampoo-cookies",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          605.2,
+          552.0,
+          612.8
+        ],
+        "text": "Regulation weekly",
+        "uri": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly",
+        "page": null
+      },
+      {
+        "from": [
+          501.0,
+          612.8,
+          536.2,
+          620.2
+        ],
+        "text": "AI Act status",
+        "uri": "https://ai.info/ethics/eu-ai-act-enforcement-fines-global-regulation-2026",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          642.0,
+          561.0,
+          654.8
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          63.8,
+          729.8,
+          102.0,
+          737.2
+        ],
+        "text": "Verizon DBIR",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          42.8,
+          738.8,
+          57.8,
+          746.2
+        ],
+        "text": "2026",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          131.2,
+          711.8,
+          186.8,
+          719.2
+        ],
+        "text": "Verizon DBIR 2026",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          220.5,
+          720.8,
+          261.0,
+          728.2
+        ],
+        "text": "SecurityWeek",
+        "uri": "https://www.securityweek.com/verizon-dbir-2026-vulnerability-exploitation-overtakes-credential-theft-as-top-breach-vector/",
+        "page": null
+      },
+      {
+        "from": [
+          309.0,
+          729.8,
+          336.8,
+          737.2
+        ],
+        "text": "Veracode",
+        "uri": "https://www.veracode.com/blog/2026-genai-code-security-report-ai-risk",
+        "page": null
+      },
+      {
+        "from": [
+          414.8,
+          738.8,
+          453.8,
+          746.2
+        ],
+        "text": "McKinsey, as",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-10-takeaways-turning-ambition-into-impact.html",
+        "page": null
+      },
+      {
+        "from": [
+          397.5,
+          747.8,
+          417.8,
+          755.2
+        ],
+        "text": "quoted",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-10-takeaways-turning-ambition-into-impact.html",
+        "page": null
+      },
+      {
+        "from": [
+          526.5,
+          711.8,
+          550.5,
+          719.2
+        ],
+        "text": "Funding",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          486.0,
+          720.8,
+          505.5,
+          728.2
+        ],
+        "text": "record",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      }
+    ]
+  },
+  {
+    "page": 4,
+    "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 4 O F 6\nThe AI Leadership Brief\n01 GROWTH · REGIONAL INDEX\n0 1 G R OW T H · P 4\nR E G I O N A L I N D E X · W H O I S A D O P T I N G A I , W H E R E\n↑ Agenda\nGlobal\nUsing a flaw in software overtook stolen passwords as the top route into breaches, and third-party involvement in breaches rose to 48%.\nAdoption: a 5,200-leader study puts the most mature adopters near 4× reported return and the slowest near none. Research: a Chinese\ntechnology group published AI drug-discovery work in a peer-reviewed journal in late Nov, one of the few items this fortnight resting on peer\nreview rather than a company claim. Verizon DBIR · Microsoft/IDC, as reported\nUnited States\nCalifornia's attorney general sued a model maker on 17 Nov over alleged safeguard failures — allegations, untested. Adoption: Amazon's\nchief executive said in late Nov that its AI business had reached a $25bn annualised run rate. UNQUALIFIED\n the run-rate figure reached us\nthrough a daily brief, not the company's filing. Regulation weekly · Daily brief Universities were also reported in late Nov to be dropping AI-\ndetection tools as too unreliable to act on. Daily brief\nEurope\nThe Commission published an Article 27 impact-assessment template on 16 Nov; synthetic-content labelling applies from 2 Dec. Adoption:\nDeutsche Telekom's fund invested €100M in Mistral on 21 Nov to put European models in front of German businesses and public bodies. The\nCommission also opened EU4Health grant calls on 25 Nov aimed at healthcare AI deployment and data compliance. AI Act status · Funding\nrecord\nUnited Kingdom\nAdoption: HM Treasury reappointed two Financial Services AI Champions on 25 Nov to carry the UK's financial-services AI adoption plan\ninto scaled deployment. UNQUALIFIED\n single-outlet report; we could not open the Treasury notice. CASRAI\nIndia\nAdoption: Microsoft India and Samhita-CGF set out a programme on 20 Nov to take 3,000 MSMEs through AI adoption in 60 days, with a\nmultilingual assistant to continue support after training, following a leadership dialogue in New Delhi. Industry leaders meeting in Mysuru on\n26 Nov said Indian manufacturing lags global peers on AI deployment. Business Today · Mysuru summit\nMiddle East\nUNQUALIFIED\nAdoption: an Israeli chipmaker spun out of Sony raised $100M on 26 Nov for low-power connectivity silicon used at the edge.\nKuwait's health ministry described cross-border robotic surgery supported by AI at a medical summit held 26–28 Nov. Funding tracker ·\nDaily brief\nJapan\nUNQUALIFIED\nAdoption: a customer-engagement software company opened an enterprise AI roadshow in Tokyo on 24 Nov, telling\nJapanese technology leaders that 44% of enterprises are expanding AI deployments while 6% report meaningful business returns. The\nfigures are the vendor's own, from the market it sells into. Japan also signalled penalties in a forthcoming AI framework. Press roundup ·\nDaily brief\nAustralia\nAdoption: at a bank-hosted AI conference on 18–19 Nov, chief executives from banking, telecoms, energy and retail said AI adoption has\nsurged while productivity gains have not yet followed, and that the payoff depends on redesigning work. The host bank set out workforce\nprinciples tied to a A$90M skills programme. CommBank · Workforce principles\nCanada\nUNQUALIFIED\nAdoption: a Canadian bank said on 27 Nov it had received 17 industry awards for AI work across banking and insurance,\nincluding a generative-AI assistant and an insurance decisioning tool. Awards are not outcomes; we report the claim, not its effect. As\nreported\n0 5 P E O P L E · P 4\nL E A D E R S S A I D\n↑ Agenda\nSpeaking with the chief executive of Commonwealth Bank at its Sydney conference on 18 Nov, Microsoft's chairman and chief executive said the next phase of AI adoption will\nrequire companies to rethink intellectual property, how people work, and how they manage cyber security risk. Our summary: all three are board-level questions rather than\ntechnology ones, and two of them are the subject of this edition. CommBank newsroom\n0 3 R I S K · P 4\nS U P P L I E R & G OV E R N A N C E R I S K\n↑ Agenda\nVendor scripts\nOn 16 November an attacker wrote malicious loader code into the customer-editable JavaScript field of a digital-experience platform used\nby many large sites, reaching visitors at about 178 organisations. The affected companies’ own systems were untouched — the vendor’s\nfile changed and their visitors received it. Ask which third-party scripts your checkout and account pages load, and from where. Cloud\nSecurity Alliance · SecureWorld\nHardware supply\nNvidia told manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand and Indonesia after new US\nexport licence requirements, with Dell and Supermicro said to have informed buyers in those countries. If your capacity plan assumes\ndelivery into those markets, re-check it. UNQUALIFIED\n Financial Times via Reuters, reaching us through a daily brief. As relayed\nAgent containment\nAWS introduced controls for running agents in isolated environments and a trusted-access API with enterprise safeguards on 24 Nov. This\nshifts work onto whoever integrated an agent into your systems. UNQUALIFIED\n vendor announcements reaching us through trade listings.\nAs listed · Daily brief\nProtocol deadlines\nA second vendor set a deadline for its workplace agents to move to a common tool protocol, after which integrations built the old way stop\nworking. Ask which agent integrations carry a supplier deadline nobody has told you about. UNQUALIFIED\n reported through a daily brief.\nDaily brief\nAgent payments\nKenya's regulator was reported to be requiring human approval for payments initiated by AI agents. The governance question it forces is\nthe same everywhere: who signs? UNQUALIFIED\n single daily brief; we could not open the regulator's notice. Daily brief\n0 3 R I S K · P 4\nW H AT W E R E J E C T E D T H I S F O R T N I G H T\n↑ Agenda\nPublished so you can see the standard being applied. An item widely circulated from India reported 18.71 crore \"AI\" procedures in dairy cattle; the abbreviation meant artificial\ninsemination, not artificial intelligence, and the item was dropped. A financial-regulator guidance item on AI agents was dated 19 October, outside this window, and was dropped\nrather than presented as new. Two banking items — an updated agentic-AI guidance claim and a first agentic bank payment by a pizza retailer — traced only to other newsletters,\nwhich we do not use as sources at any tier, and were dropped despite being the strongest banking material we saw. One earnings release calling AI an end-market was dropped:\nremoving the word AI left the story intact.\n0 3 R I S K · P 4\nL E A D E R S H I P AC T I O N S T H I S F O R T N I G H T\n↑ Agenda\n1. Ask for the list of third-party packages your products ship. If nobody can produce it\nthis week, that is the finding.\n2. Name one person accountable for AI returns, not AI adoption.\n3. Set a patch deadline for internet-facing, actively exploited flaws, in hours not weeks.\n4. Require a failing-then-passing test for every AI-generated security fix before it\nmerges.\n5. Turn on phishing-resistant MFA for every code maintainer and build identity.\n6. Decide your position on customer-side AI agents at your checkout, and write it down.\n7. Check whether EU synthetic-content labelling applies to anything you publish after 2\nDec.\n8. Pick one process to redesign around AI this quarter. Measure it in money, not hours.\n9. Ask which of your AI vendors also authored the research you are quoting back to the\nboard.\n10. Confirm who may approve a payment initiated by an AI agent — a person, or a\nmandate with a limit.\n11. Check whether any server or GPU order routes through Malaysia, Singapore, Thailand\nor Indonesia.\nThe AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 4 of 6\n",
+    "blocks": [
+      {
+        "bbox": [
+          34.0,
+          28.7,
+          561.3,
+          52.1
+        ],
+        "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 4 O F 6\nThe AI Leadership Brief\n01 GROWTH · REGIONAL INDEX"
+      },
+      {
+        "bbox": [
+          38.5,
+          70.4,
+          556.3,
+          79.7
+        ],
+        "text": "0 1 G R OW T H · P 4\nR E G I O N A L I N D E X · W H O I S A D O P T I N G A I , W H E R E\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          92.1,
+          555.3,
+          125.2
+        ],
+        "text": "Global\nUsing a flaw in software overtook stolen passwords as the top route into breaches, and third-party involvement in breaches rose to 48%.\nAdoption: a 5,200-leader study puts the most mature adopters near 4× reported return and the slowest near none. Research: a Chinese\ntechnology group published AI drug-discovery work in a peer-reviewed journal in late Nov, one of the few items this fortnight resting on peer\nreview rather than a company claim. Verizon DBIR · Microsoft/IDC, as reported"
+      },
+      {
+        "bbox": [
+          34.0,
+          130.3,
+          548.3,
+          163.5
+        ],
+        "text": "United States\nCalifornia's attorney general sued a model maker on 17 Nov over alleged safeguard failures — allegations, untested. Adoption: Amazon's\nchief executive said in late Nov that its AI business had reached a $25bn annualised run rate. UNQUALIFIED\n the run-rate figure reached us\nthrough a daily brief, not the company's filing. Regulation weekly · Daily brief Universities were also reported in late Nov to be dropping AI-\ndetection tools as too unreliable to act on. Daily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          168.6,
+          555.5,
+          201.7
+        ],
+        "text": "Europe\nThe Commission published an Article 27 impact-assessment template on 16 Nov; synthetic-content labelling applies from 2 Dec. Adoption:\nDeutsche Telekom's fund invested €100M in Mistral on 21 Nov to put European models in front of German businesses and public bodies. The\nCommission also opened EU4Health grant calls on 25 Nov aimed at healthcare AI deployment and data compliance. AI Act status · Funding\nrecord"
+      },
+      {
+        "bbox": [
+          34.0,
+          206.8,
+          545.7,
+          222.7
+        ],
+        "text": "United Kingdom\nAdoption: HM Treasury reappointed two Financial Services AI Champions on 25 Nov to carry the UK's financial-services AI adoption plan\ninto scaled deployment. UNQUALIFIED\n single-outlet report; we could not open the Treasury notice. CASRAI"
+      },
+      {
+        "bbox": [
+          34.0,
+          227.8,
+          551.5,
+          252.0
+        ],
+        "text": "India\nAdoption: Microsoft India and Samhita-CGF set out a programme on 20 Nov to take 3,000 MSMEs through AI adoption in 60 days, with a\nmultilingual assistant to continue support after training, following a leadership dialogue in New Delhi. Industry leaders meeting in Mysuru on\n26 Nov said Indian manufacturing lags global peers on AI deployment. Business Today · Mysuru summit"
+      },
+      {
+        "bbox": [
+          34.0,
+          257.1,
+          552.8,
+          282.0
+        ],
+        "text": "Middle East\nUNQUALIFIED\nAdoption: an Israeli chipmaker spun out of Sony raised $100M on 26 Nov for low-power connectivity silicon used at the edge.\nKuwait's health ministry described cross-border robotic surgery supported by AI at a medical summit held 26–28 Nov. Funding tracker ·\nDaily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          287.1,
+          541.1,
+          320.2
+        ],
+        "text": "Japan\nUNQUALIFIED\nAdoption: a customer-engagement software company opened an enterprise AI roadshow in Tokyo on 24 Nov, telling\nJapanese technology leaders that 44% of enterprises are expanding AI deployments while 6% report meaningful business returns. The\nfigures are the vendor's own, from the market it sells into. Japan also signalled penalties in a forthcoming AI framework. Press roundup ·\nDaily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          325.3,
+          545.1,
+          349.5
+        ],
+        "text": "Australia\nAdoption: at a bank-hosted AI conference on 18–19 Nov, chief executives from banking, telecoms, energy and retail said AI adoption has\nsurged while productivity gains have not yet followed, and that the payoff depends on redesigning work. The host bank set out workforce\nprinciples tied to a A$90M skills programme. CommBank · Workforce principles"
+      },
+      {
+        "bbox": [
+          34.0,
+          354.6,
+          534.9,
+          379.5
+        ],
+        "text": "Canada\nUNQUALIFIED\nAdoption: a Canadian bank said on 27 Nov it had received 17 industry awards for AI work across banking and insurance,\nincluding a generative-AI assistant and an insurance decisioning tool. Awards are not outcomes; we report the claim, not its effect. As\nreported"
+      },
+      {
+        "bbox": [
+          38.5,
+          395.1,
+          556.3,
+          404.5
+        ],
+        "text": "0 5 P E O P L E · P 4\nL E A D E R S S A I D\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          415.1,
+          545.2,
+          437.8
+        ],
+        "text": "Speaking with the chief executive of Commonwealth Bank at its Sydney conference on 18 Nov, Microsoft's chairman and chief executive said the next phase of AI adoption will\nrequire companies to rethink intellectual property, how people work, and how they manage cyber security risk. Our summary: all three are board-level questions rather than\ntechnology ones, and two of them are the subject of this edition. CommBank newsroom"
+      },
+      {
+        "bbox": [
+          38.5,
+          451.4,
+          556.3,
+          460.7
+        ],
+        "text": "0 3 R I S K · P 4\nS U P P L I E R & G OV E R N A N C E R I S K\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          473.8,
+          546.6,
+          507.0
+        ],
+        "text": "Vendor scripts\nOn 16 November an attacker wrote malicious loader code into the customer-editable JavaScript field of a digital-experience platform used\nby many large sites, reaching visitors at about 178 organisations. The affected companies’ own systems were untouched — the vendor’s\nfile changed and their visitors received it. Ask which third-party scripts your checkout and account pages load, and from where. Cloud\nSecurity Alliance · SecureWorld"
+      },
+      {
+        "bbox": [
+          34.0,
+          512.1,
+          555.5,
+          536.2
+        ],
+        "text": "Hardware supply\nNvidia told manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand and Indonesia after new US\nexport licence requirements, with Dell and Supermicro said to have informed buyers in those countries. If your capacity plan assumes\ndelivery into those markets, re-check it. UNQUALIFIED\n Financial Times via Reuters, reaching us through a daily brief. As relayed"
+      },
+      {
+        "bbox": [
+          34.0,
+          541.3,
+          552.7,
+          566.2
+        ],
+        "text": "Agent containment\nAWS introduced controls for running agents in isolated environments and a trusted-access API with enterprise safeguards on 24 Nov. This\nshifts work onto whoever integrated an agent into your systems. UNQUALIFIED\n vendor announcements reaching us through trade listings.\nAs listed · Daily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          571.3,
+          549.9,
+          595.5
+        ],
+        "text": "Protocol deadlines\nA second vendor set a deadline for its workplace agents to move to a common tool protocol, after which integrations built the old way stop\nworking. Ask which agent integrations carry a supplier deadline nobody has told you about. UNQUALIFIED\n reported through a daily brief.\nDaily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          600.6,
+          544.8,
+          617.2
+        ],
+        "text": "Agent payments\nKenya's regulator was reported to be requiring human approval for payments initiated by AI agents. The governance question it forces is\nthe same everywhere: who signs? UNQUALIFIED\n single daily brief; we could not open the regulator's notice. Daily brief"
+      },
+      {
+        "bbox": [
+          38.5,
+          632.9,
+          556.3,
+          642.2
+        ],
+        "text": "0 3 R I S K · P 4\nW H AT W E R E J E C T E D T H I S F O R T N I G H T\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          652.9,
+          555.2,
+          691.3
+        ],
+        "text": "Published so you can see the standard being applied. An item widely circulated from India reported 18.71 crore \"AI\" procedures in dairy cattle; the abbreviation meant artificial\ninsemination, not artificial intelligence, and the item was dropped. A financial-regulator guidance item on AI agents was dated 19 October, outside this window, and was dropped\nrather than presented as new. Two banking items — an updated agentic-AI guidance claim and a first agentic bank payment by a pizza retailer — traced only to other newsletters,\nwhich we do not use as sources at any tier, and were dropped despite being the strongest banking material we saw. One earnings release calling AI an end-market was dropped:\nremoving the word AI left the story intact."
+      },
+      {
+        "bbox": [
+          38.5,
+          704.9,
+          556.3,
+          714.2
+        ],
+        "text": "0 3 R I S K · P 4\nL E A D E R S H I P AC T I O N S T H I S F O R T N I G H T\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          38.1,
+          724.9,
+          292.3,
+          789.6
+        ],
+        "text": "1. Ask for the list of third-party packages your products ship. If nobody can produce it\nthis week, that is the finding.\n2. Name one person accountable for AI returns, not AI adoption.\n3. Set a patch deadline for internet-facing, actively exploited flaws, in hours not weeks.\n4. Require a failing-then-passing test for every AI-generated security fix before it\nmerges.\n5. Turn on phishing-resistant MFA for every code maintainer and build identity.\n6. Decide your position on customer-side AI agents at your checkout, and write it down."
+      },
+      {
+        "bbox": [
+          299.1,
+          724.9,
+          559.4,
+          797.8
+        ],
+        "text": "7. Check whether EU synthetic-content labelling applies to anything you publish after 2\nDec.\n8. Pick one process to redesign around AI this quarter. Measure it in money, not hours.\n9. Ask which of your AI vendors also authored the research you are quoting back to the\nboard.\n10. Confirm who may approve a payment initiated by an AI agent — a person, or a\nmandate with a limit.\n11. Check whether any server or GPU order routes through Malaysia, Singapore, Thailand\nor Indonesia."
+      },
+      {
+        "bbox": [
+          34.0,
+          814.8,
+          561.3,
+          821.9
+        ],
+        "text": "The AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 4 of 6"
+      }
+    ],
+    "links": [
+      {
+        "from": [
+          521.2,
+          68.2,
+          561.0,
+          81.0
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          222.8,
+          117.0,
+          264.8,
+          125.2
+        ],
+        "text": "Verizon DBIR",
+        "uri": "https://www.verizon.com/about/news/breach-industry-wide-dbir-finds",
+        "page": null
+      },
+      {
+        "from": [
+          270.8,
+          117.0,
+          355.5,
+          125.2
+        ],
+        "text": "Microsoft/IDC, as reported",
+        "uri": "https://infotechlead.com/artificial-intelligence/enterprise-ai-leaders-achieve-4x-roi-but-only-20-percent-have-workforce-training-plans-microsoft-idc-report-99766",
+        "page": null
+      },
+      {
+        "from": [
+          253.5,
+          147.0,
+          312.0,
+          155.2
+        ],
+        "text": "Regulation weekly",
+        "uri": "https://www.originbrief.app/en/reports/ai-regulation-policy/2026-11-23/weekly",
+        "page": null
+      },
+      {
+        "from": [
+          318.0,
+          147.0,
+          350.2,
+          155.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure",
+        "page": null
+      },
+      {
+        "from": [
+          240.8,
+          155.2,
+          273.8,
+          163.5
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          477.8,
+          184.5,
+          518.2,
+          192.8
+        ],
+        "text": "AI Act status",
+        "uri": "https://ai.info/ethics/eu-ai-act-enforcement-fines-global-regulation-2026",
+        "page": null
+      },
+      {
+        "from": [
+          524.2,
+          184.5,
+          549.8,
+          192.8
+        ],
+        "text": "Funding",
+        "uri": "https://app.fundz.net/fundings/mistral-ai-funding-round-series-d-f917ad",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          193.5,
+          126.0,
+          201.8
+        ],
+        "text": "record",
+        "uri": "https://app.fundz.net/fundings/mistral-ai-funding-round-series-d-f917ad",
+        "page": null
+      },
+      {
+        "from": [
+          422.2,
+          214.5,
+          447.0,
+          222.8
+        ],
+        "text": "CASRAI",
+        "uri": "https://casrai.org/news/hm-treasury-reappoints-ai-champions-financial-services-research-2026",
+        "page": null
+      },
+      {
+        "from": [
+          331.5,
+          243.8,
+          381.8,
+          252.0
+        ],
+        "text": "Business Today",
+        "uri": "https://www.businesstoday.in/latest/corporate/story/microsoft-to-help-3000-indian-msmes-adopt-ai-in-60-days-can-technology-transform-small-businesses-568854-2026-11-20",
+        "page": null
+      },
+      {
+        "from": [
+          387.8,
+          243.8,
+          437.2,
+          252.0
+        ],
+        "text": "Mysuru summit",
+        "uri": "https://emergent.sh/news/mysuru-summit-calls-wider-ai-adoption",
+        "page": null
+      },
+      {
+        "from": [
+          485.2,
+          265.5,
+          535.5,
+          273.8
+        ],
+        "text": "Funding tracker",
+        "uri": "https://aifundingtracker.com/ai-funding-news-november-26-2026/",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          273.8,
+          137.2,
+          282.0
+        ],
+        "text": "Daily brief",
+        "uri": "https://riorundown.substack.com/p/ai-news-nov-29-2026-ai-infrastructure",
+        "page": null
+      },
+      {
+        "from": [
+          490.5,
+          303.8,
+          537.0,
+          312.0
+        ],
+        "text": "Press roundup",
+        "uri": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-28-2026/",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          312.0,
+          137.2,
+          320.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          249.8,
+          341.2,
+          287.2,
+          349.5
+        ],
+        "text": "CommBank",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-10-takeaways-turning-ambition-into-impact.html",
+        "page": null
+      },
+      {
+        "from": [
+          292.5,
+          341.2,
+          359.2,
+          349.5
+        ],
+        "text": "Workforce principles",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/workforce-principles.html",
+        "page": null
+      },
+      {
+        "from": [
+          523.5,
+          363.0,
+          531.8,
+          371.2
+        ],
+        "text": "As",
+        "uri": "https://newsminimalist.com/articles/bmo-wins-17-awards-for-ai-innovation-in-banking-and-insurance-4da680a4",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          371.2,
+          132.8,
+          379.5
+        ],
+        "text": "reported",
+        "uri": "https://newsminimalist.com/articles/bmo-wins-17-awards-for-ai-innovation-in-banking-and-insurance-4da680a4",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          393.8,
+          561.0,
+          405.8
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          224.2,
+          430.5,
+          289.5,
+          438.0
+        ],
+        "text": "CommBank newsroom",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/satya-nadella-matt-comyn-acclerate-ai.html",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          450.0,
+          561.0,
+          462.8
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          516.8,
+          489.8,
+          535.5,
+          498.0
+        ],
+        "text": "Cloud",
+        "uri": "https://labs.cloudsecurityalliance.org/research/csa-research-note-optimjack-optimizely-script-supply-chain-2/",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          498.8,
+          159.0,
+          507.0
+        ],
+        "text": "Security Alliance",
+        "uri": "https://labs.cloudsecurityalliance.org/research/csa-research-note-optimjack-optimizely-script-supply-chain-2/",
+        "page": null
+      },
+      {
+        "from": [
+          164.2,
+          498.8,
+          205.5,
+          507.0
+        ],
+        "text": "SecureWorld",
+        "uri": "https://www.secureworld.io/industry-news/third-party-script-hijack-optimjack",
+        "page": null
+      },
+      {
+        "from": [
+          483.8,
+          528.0,
+          517.5,
+          536.2
+        ],
+        "text": "As relayed",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          558.0,
+          132.0,
+          566.2
+        ],
+        "text": "As listed",
+        "uri": "https://dailyartifact.ai/tags/enterprise-ai",
+        "page": null
+      },
+      {
+        "from": [
+          138.0,
+          558.0,
+          171.0,
+          566.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          587.2,
+          137.2,
+          595.5
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          456.0,
+          609.0,
+          488.2,
+          617.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          630.8,
+          561.0,
+          643.5
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          521.2,
+          703.5,
+          561.0,
+          715.5
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      }
+    ]
+  },
+  {
+    "page": 5,
+    "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 5 O F 6\nThe AI Leadership Brief\n01 GROWTH · THE LEAD\n0 1 G R OW T H · P 5\nL E A D : T H E R E T U R N S GA P\n↑ Agenda\nENTERPRISE AI · 17–30 NOV 2026 · GLOBAL\nAlmost everyone reports working faster. Almost nobody reports a different business.\nThree separate pieces of evidence landed in this fortnight, and they point the\nsame way. At a bank-hosted AI conference in Sydney on 19 November, a\nMcKinsey partner told the audience that 80% of people in organisations\nreport personal productivity gains from AI, while only 6% of companies say\nit is fundamentally changing their business. The panel's conclusion was that\nthe gains come from redesigning how work is done, not from adoption itself.\nA software company's November study, based on IDC research across more\nthan 5,200 business and technology leaders in 28 industries, puts the most\nmature adopters at an average 4× reported return, with 39% reporting at least\n5×. Among slower adopters, 4% report returns above that threshold. The\nreport states these are survey-reported figures, not independently audited\nresults, and the company sells the tools being measured.\nA research firm's report published on 30 November, surveying more than 800\nenterprise technology leaders across North America, Europe and Asia-Pacific,\nforecasts that half of CIOs will miss their AI return targets in 2027. It names\nthree causes: data foundations that cannot feed the models, organisational\nresistance to changing the process, and timelines set without allowing for that\nchange. This is a forecast, not a measurement.\nOpen: CommBank Accelerate AI, 19 Nov · CommBank, 18 Nov · Microsoft/IDC, as reported ·\nForrester, as reported\nOUR SUMMARY · WHY THIS IS THE LEAD\nThe three findings disagree on the numbers and agree on the shape:\ntime saved is not money earned, and the conversion is a\nmanagement act, not a technical one.\nFor a business CXO this is the whole question. If your people are\nfaster and your margin is unchanged, the saved hours went\nsomewhere — usually back into the same process, which still has\nthe same number of steps and the same number of people.\nTwo of the three sources sell AI products or advice into the market\nthey are measuring. We report the figures with that stated, and we\nwould not treat any of them as an audited result.\nWhat none of them measures is the thing a CXO actually needs:\ncash released, revenue added, or headcount redeployed. That\nnumber exists only inside your own business, and this fortnight's\nevidence is a prompt to go and find it.\nADVISORY · HOW TO TURN THIS INTO PROFIT · THE EDITOR'S VIEW\nThe firms reporting returns are not the ones that bought the most licences; on this fortnight's evidence they are the ones that changed a process. Pick one\nprocess this quarter and redesign it, rather than accelerating every process at once. Choose one where the output is countable — quotes issued, claims\nsettled, invoices cleared — set the baseline first, and hold one named executive accountable for the money, not the adoption rate. Then decide in advance what\nyou will do with the capacity you free: sell it, or remove it. If neither, the gain stays as time and never reaches the P&L. This advisory is the editor's.\n0 2 C O S T · P 5\nT H E T H R E E P I E C E S O F E V I D E N C E , W E I G H E D\nSOURCE & DATE\nWHAT IT ACTUALLY MEASURED\nSAMPLE\nWHOSE INTEREST\nMcKinsey, quoted at a\nbank conference · 19 Nov\nSelf-reported personal productivity gain, against self-reported\ncompany-level business change\nNot stated in the report we could open\nAdvisory firm that sells AI\ntransformation work\nMicrosoft with IDC · 12\nNov, circulated through the\nfortnight\nSelf-reported return multiples by adoption maturity; the report states\nthese are not audited\n5,200+ business and technology leaders,\n28 industries\nVendor of the tools being measured\nForrester · 30 Nov\nA forecast that half of CIOs will miss 2027 AI return targets, with three\nnamed causes\n800+ enterprise technology leaders,\nthree regions\nResearch firm selling the analysis; no\nAI product\nHow to read this table. None of the three is an audited financial result, and two are produced by sellers into the market they measure. We publish them because they are the best\navailable evidence this fortnight and because they agree with each other on direction, not because any one of them is proof. Our summary: treat all three as a prompt to measure\nyour own returns, not as a benchmark to be compared against.\n0 1 G R OW T H · P 5\nO N E P R O C E S S , AC T U A L LY R E D E S I G N E D\nThe clearest in-window example of the thing the evidence says is missing came from a bank's own security function. Commonwealth Bank said on 18 November that a five-agent AI\nsystem now turns cyber threat intelligence into action in minutes, and that the bank had reprioritised work to do it — slowing some business development to fix known flaws faster\nand modernise sooner. Our summary: note what makes this different from a productivity pilot. The unit of change is a process with a measurable cycle time, there is a stated trade-\noff in what got slowed, and an executive owns the result. That is the shape the evidence above is asking for. CommBank, 18 Nov\n0 5 P E O P L E · P 5\nWO R K F O R C E & TA L E N T\n↑ Agenda\nSkills before tools\nCommonwealth Bank set out workforce principles on 18 Nov tied to a A$90M skills programme, its chief executive saying technology\ninvestment alone will not deliver capability. In the same fortnight's 5,200-leader study, only about 20% of organisations reported having a\nworkforce training plan for AI. That gap is the returns gap above, seen from the people side. CommBank · Microsoft/IDC, as reported\n0 2 C O S T · P 5\nW H AT WO U L D C H A N G E O U R M I N D\nA lead should say what would refute it. A vendor roadshow in Tokyo on 24 Nov put 44% of enterprises expanding AI deployments against 6% reporting meaningful returns —\nconsistent with the lead, though the figures are the vendor's own. What would cut against it is a credible, audited account of AI returns at scale from an organisation with nothing\nto sell. None appeared in this window. If one appears, we will lead on it. UNQUALIFIED\n the Tokyo figures reached us through a press roundup. Press roundup\nASK YOUR LEADERSHIP TEAM · EDITOR'S QUESTIONS\nThe AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 5 of 6\nWhat did AI change in our P&L last quarter — and who owns that number?\n▸\nWhich process did we redesign, as opposed to speed up?\n▸\nIf our people saved hours, where did those hours go?\n▸\nWhich of our AI suppliers also supplies the research we are quoting back to\nourselves?\n▸\nWhat would we slow down to make one AI redesign actually happen?\n▸\n",
+    "blocks": [
+      {
+        "bbox": [
+          34.0,
+          28.7,
+          561.3,
+          52.1
+        ],
+        "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 5 O F 6\nThe AI Leadership Brief\n01 GROWTH · THE LEAD"
+      },
+      {
+        "bbox": [
+          38.5,
+          70.4,
+          556.3,
+          79.7
+        ],
+        "text": "0 1 G R OW T H · P 5\nL E A D : T H E R E T U R N S GA P\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          90.3,
+          554.0,
+          113.6
+        ],
+        "text": "ENTERPRISE AI · 17–30 NOV 2026 · GLOBAL\nAlmost everyone reports working faster. Almost nobody reports a different business."
+      },
+      {
+        "bbox": [
+          34.0,
+          119.4,
+          302.5,
+          169.6
+        ],
+        "text": "Three separate pieces of evidence landed in this fortnight, and they point the\nsame way. At a bank-hosted AI conference in Sydney on 19 November, a\nMcKinsey partner told the audience that 80% of people in organisations\nreport personal productivity gains from AI, while only 6% of companies say\nit is fundamentally changing their business. The panel's conclusion was that"
+      },
+      {
+        "bbox": [
+          34.0,
+          172.6,
+          296.2,
+          180.8
+        ],
+        "text": "the gains come from redesigning how work is done, not from adoption itself."
+      },
+      {
+        "bbox": [
+          34.0,
+          187.6,
+          304.9,
+          248.3
+        ],
+        "text": "A software company's November study, based on IDC research across more\nthan 5,200 business and technology leaders in 28 industries, puts the most\nmature adopters at an average 4× reported return, with 39% reporting at least\n5×. Among slower adopters, 4% report returns above that threshold. The\nreport states these are survey-reported figures, not independently audited\nresults, and the company sells the tools being measured."
+      },
+      {
+        "bbox": [
+          34.0,
+          255.1,
+          303.3,
+          273.8
+        ],
+        "text": "A research firm's report published on 30 November, surveying more than 800\nenterprise technology leaders across North America, Europe and Asia-Pacific,"
+      },
+      {
+        "bbox": [
+          34.0,
+          276.9,
+          302.0,
+          316.6
+        ],
+        "text": "forecasts that half of CIOs will miss their AI return targets in 2027. It names\nthree causes: data foundations that cannot feed the models, organisational\nresistance to changing the process, and timelines set without allowing for that\nchange. This is a forecast, not a measurement."
+      },
+      {
+        "bbox": [
+          34.0,
+          322.1,
+          299.8,
+          338.1
+        ],
+        "text": "Open: CommBank Accelerate AI, 19 Nov · CommBank, 18 Nov · Microsoft/IDC, as reported ·\nForrester, as reported"
+      },
+      {
+        "bbox": [
+          327.9,
+          126.5,
+          476.8,
+          133.2
+        ],
+        "text": "OUR SUMMARY · WHY THIS IS THE LEAD"
+      },
+      {
+        "bbox": [
+          327.9,
+          139.2,
+          551.2,
+          156.7
+        ],
+        "text": "The three findings disagree on the numbers and agree on the shape:\ntime saved is not money earned, and the conversion is a"
+      },
+      {
+        "bbox": [
+          327.9,
+          159.5,
+          450.1,
+          167.2
+        ],
+        "text": "management act, not a technical one."
+      },
+      {
+        "bbox": [
+          327.9,
+          173.0,
+          537.7,
+          180.7
+        ],
+        "text": "For a business CXO this is the whole question. If your people are"
+      },
+      {
+        "bbox": [
+          327.9,
+          183.5,
+          540.8,
+          210.7
+        ],
+        "text": "faster and your margin is unchanged, the saved hours went\nsomewhere — usually back into the same process, which still has\nthe same number of steps and the same number of people."
+      },
+      {
+        "bbox": [
+          327.9,
+          217.2,
+          544.4,
+          234.7
+        ],
+        "text": "Two of the three sources sell AI products or advice into the market\nthey are measuring. We report the figures with that stated, and we"
+      },
+      {
+        "bbox": [
+          327.9,
+          237.5,
+          485.1,
+          245.2
+        ],
+        "text": "would not treat any of them as an audited result."
+      },
+      {
+        "bbox": [
+          327.9,
+          251.0,
+          535.2,
+          258.7
+        ],
+        "text": "What none of them measures is the thing a CXO actually needs:"
+      },
+      {
+        "bbox": [
+          327.9,
+          261.5,
+          543.9,
+          288.7
+        ],
+        "text": "cash released, revenue added, or headcount redeployed. That\nnumber exists only inside your own business, and this fortnight's\nevidence is a prompt to go and find it."
+      },
+      {
+        "bbox": [
+          42.3,
+          350.7,
+          291.5,
+          357.5
+        ],
+        "text": "ADVISORY · HOW TO TURN THIS INTO PROFIT · THE EDITOR'S VIEW"
+      },
+      {
+        "bbox": [
+          42.3,
+          362.2,
+          531.3,
+          369.7
+        ],
+        "text": "The firms reporting returns are not the ones that bought the most licences; on this fortnight's evidence they are the ones that changed a process. Pick one"
+      },
+      {
+        "bbox": [
+          42.3,
+          372.7,
+          546.9,
+          389.9
+        ],
+        "text": "process this quarter and redesign it, rather than accelerating every process at once. Choose one where the output is countable — quotes issued, claims\nsettled, invoices cleared — set the baseline first, and hold one named executive accountable for the money, not the adoption rate. Then decide in advance what"
+      },
+      {
+        "bbox": [
+          42.3,
+          392.9,
+          505.3,
+          400.4
+        ],
+        "text": "you will do with the capacity you free: sell it, or remove it. If neither, the gain stays as time and never reaches the P&L. This advisory is the editor's."
+      },
+      {
+        "bbox": [
+          38.5,
+          419.1,
+          336.4,
+          428.5
+        ],
+        "text": "0 2 C O S T · P 5\nT H E T H R E E P I E C E S O F E V I D E N C E , W E I G H E D"
+      },
+      {
+        "bbox": [
+          34.0,
+          441.0,
+          509.7,
+          447.4
+        ],
+        "text": "SOURCE & DATE\nWHAT IT ACTUALLY MEASURED\nSAMPLE\nWHOSE INTEREST"
+      },
+      {
+        "bbox": [
+          34.0,
+          452.1,
+          107.2,
+          466.3
+        ],
+        "text": "McKinsey, quoted at a\nbank conference · 19 Nov"
+      },
+      {
+        "bbox": [
+          119.0,
+          452.1,
+          293.7,
+          466.3
+        ],
+        "text": "Self-reported personal productivity gain, against self-reported\ncompany-level business change"
+      },
+      {
+        "bbox": [
+          324.3,
+          452.1,
+          519.9,
+          466.3
+        ],
+        "text": "Not stated in the report we could open\nAdvisory firm that sells AI\ntransformation work"
+      },
+      {
+        "bbox": [
+          34.0,
+          470.1,
+          112.9,
+          491.8
+        ],
+        "text": "Microsoft with IDC · 12\nNov, circulated through the\nfortnight"
+      },
+      {
+        "bbox": [
+          119.0,
+          470.1,
+          311.6,
+          484.3
+        ],
+        "text": "Self-reported return multiples by adoption maturity; the report states\nthese are not audited"
+      },
+      {
+        "bbox": [
+          324.3,
+          470.1,
+          548.6,
+          484.3
+        ],
+        "text": "5,200+ business and technology leaders,\n28 industries\nVendor of the tools being measured"
+      },
+      {
+        "bbox": [
+          34.0,
+          495.6,
+          315.1,
+          509.8
+        ],
+        "text": "Forrester · 30 Nov\nA forecast that half of CIOs will miss 2027 AI return targets, with three\nnamed causes"
+      },
+      {
+        "bbox": [
+          324.3,
+          495.6,
+          426.9,
+          509.8
+        ],
+        "text": "800+ enterprise technology leaders,\nthree regions"
+      },
+      {
+        "bbox": [
+          448.1,
+          495.6,
+          552.4,
+          509.8
+        ],
+        "text": "Research firm selling the analysis; no\nAI product"
+      },
+      {
+        "bbox": [
+          34.0,
+          515.6,
+          553.0,
+          540.6
+        ],
+        "text": "How to read this table. None of the three is an audited financial result, and two are produced by sellers into the market they measure. We publish them because they are the best\navailable evidence this fortnight and because they agree with each other on direction, not because any one of them is proof. Our summary: treat all three as a prompt to measure\nyour own returns, not as a benchmark to be compared against."
+      },
+      {
+        "bbox": [
+          38.5,
+          554.9,
+          325.3,
+          564.2
+        ],
+        "text": "0 1 G R OW T H · P 5\nO N E P R O C E S S , AC T U A L LY R E D E S I G N E D"
+      },
+      {
+        "bbox": [
+          34.0,
+          574.9,
+          560.7,
+          608.8
+        ],
+        "text": "The clearest in-window example of the thing the evidence says is missing came from a bank's own security function. Commonwealth Bank said on 18 November that a five-agent AI\nsystem now turns cyber threat intelligence into action in minutes, and that the bank had reprioritised work to do it — slowing some business development to fix known flaws faster\nand modernise sooner. Our summary: note what makes this different from a productivity pilot. The unit of change is a process with a measurable cycle time, there is a stated trade-\noff in what got slowed, and an executive owns the result. That is the shape the evidence above is asking for. CommBank, 18 Nov"
+      },
+      {
+        "bbox": [
+          38.5,
+          623.1,
+          556.3,
+          632.5
+        ],
+        "text": "0 5 P E O P L E · P 5\nWO R K F O R C E & TA L E N T\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          647.8,
+          545.6,
+          675.0
+        ],
+        "text": "Skills before tools\nCommonwealth Bank set out workforce principles on 18 Nov tied to a A$90M skills programme, its chief executive saying technology\ninvestment alone will not deliver capability. In the same fortnight's 5,200-leader study, only about 20% of organisations reported having a\nworkforce training plan for AI. That gap is the returns gap above, seen from the people side. CommBank · Microsoft/IDC, as reported"
+      },
+      {
+        "bbox": [
+          38.5,
+          693.6,
+          283.4,
+          703.0
+        ],
+        "text": "0 2 C O S T · P 5\nW H AT WO U L D C H A N G E O U R M I N D"
+      },
+      {
+        "bbox": [
+          34.0,
+          713.6,
+          561.0,
+          738.6
+        ],
+        "text": "A lead should say what would refute it. A vendor roadshow in Tokyo on 24 Nov put 44% of enterprises expanding AI deployments against 6% reporting meaningful returns —\nconsistent with the lead, though the figures are the vendor's own. What would cut against it is a credible, audited account of AI returns at scale from an organisation with nothing\nto sell. None appeared in this window. If one appears, we will lead on it. UNQUALIFIED\n the Tokyo figures reached us through a press roundup. Press roundup"
+      },
+      {
+        "bbox": [
+          34.0,
+          750.5,
+          231.6,
+          757.2
+        ],
+        "text": "ASK YOUR LEADERSHIP TEAM · EDITOR'S QUESTIONS"
+      },
+      {
+        "bbox": [
+          34.0,
+          814.8,
+          561.3,
+          821.9
+        ],
+        "text": "The AI Leadership Brief · Edition 09.15\n16–30 Nov 2026 · Page 5 of 6"
+      },
+      {
+        "bbox": [
+          34.0,
+          761.0,
+          276.0,
+          768.8
+        ],
+        "text": "What did AI change in our P&L last quarter — and who owns that number?\n▸"
+      },
+      {
+        "bbox": [
+          34.0,
+          773.0,
+          225.4,
+          780.8
+        ],
+        "text": "Which process did we redesign, as opposed to speed up?\n▸"
+      },
+      {
+        "bbox": [
+          34.0,
+          785.8,
+          211.1,
+          793.6
+        ],
+        "text": "If our people saved hours, where did those hours go?\n▸"
+      },
+      {
+        "bbox": [
+          307.6,
+          761.0,
+          554.6,
+          778.4
+        ],
+        "text": "Which of our AI suppliers also supplies the research we are quoting back to\nourselves?\n▸"
+      },
+      {
+        "bbox": [
+          307.6,
+          782.8,
+          534.2,
+          790.6
+        ],
+        "text": "What would we slow down to make one AI redesign actually happen?\n▸"
+      }
+    ],
+    "links": [
+      {
+        "from": [
+          521.2,
+          68.2,
+          561.0,
+          81.0
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          53.2,
+          321.8,
+          151.5,
+          329.2
+        ],
+        "text": "CommBank Accelerate AI, 19 Nov",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-10-takeaways-turning-ambition-into-impact.html",
+        "page": null
+      },
+      {
+        "from": [
+          156.8,
+          321.8,
+          213.8,
+          329.2
+        ],
+        "text": "CommBank, 18 Nov",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/accelerate-ai-australia-productivity-business-redesign.html",
+        "page": null
+      },
+      {
+        "from": [
+          219.0,
+          321.8,
+          296.2,
+          329.2
+        ],
+        "text": "Microsoft/IDC, as reported",
+        "uri": "https://infotechlead.com/artificial-intelligence/enterprise-ai-leaders-achieve-4x-roi-but-only-20-percent-have-workforce-training-plans-microsoft-idc-report-99766",
+        "page": null
+      },
+      {
+        "from": [
+          33.8,
+          330.8,
+          97.5,
+          338.2
+        ],
+        "text": "Forrester, as reported",
+        "uri": "https://emergent.sh/news/half-cios-miss-ai-roi-targets-2027-forrester",
+        "page": null
+      },
+      {
+        "from": [
+          351.0,
+          601.5,
+          408.0,
+          609.0
+        ],
+        "text": "CommBank, 18 Nov",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/commbank-agentic-shield-ai-cyber-defence.html",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          621.8,
+          561.0,
+          633.8
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          405.8,
+          666.8,
+          443.2,
+          675.0
+        ],
+        "text": "CommBank",
+        "uri": "https://www.commbank.com.au/articles/newsroom/2026/11/workforce-principles.html",
+        "page": null
+      },
+      {
+        "from": [
+          448.5,
+          666.8,
+          534.0,
+          675.0
+        ],
+        "text": "Microsoft/IDC, as reported",
+        "uri": "https://infotechlead.com/artificial-intelligence/enterprise-ai-leaders-achieve-4x-roi-but-only-20-percent-have-workforce-training-plans-microsoft-idc-report-99766",
+        "page": null
+      },
+      {
+        "from": [
+          453.8,
+          731.2,
+          496.5,
+          738.8
+        ],
+        "text": "Press roundup",
+        "uri": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-november-28-2026/",
+        "page": null
+      }
+    ]
+  },
+  {
+    "page": 6,
+    "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 6 O F 6\nThe AI Leadership Brief\n02 COST · 03 RISK · 04 CAPITAL\n0 2 C O S T · P 6\nM O D E L R E L E A S E S A N D P R I C E S\n↑ Agenda\n17 Nov\nOpenAI released GPT-6.2 Astra and Sol. Astra is listed at $8 per million input and $40 per million output tokens, which the tracker puts at\n20% below the previous Astra; Sol stays at $2 / $10. UNQUALIFIED\n prices taken from a release tracker, not the vendor's pricing page.\nRelease tracker\n18 Nov\nGoogle released Gemini 4 Neon as a middle tier at $3 / $15 per million tokens, below Carbon's standard $4 / $20, which takes effect from 1\nDecember. If you budgeted on Carbon's introductory rate, that budget changes this week. UNQUALIFIED\n same tracker. Release tracker\n16–27 Nov\nAlso released: Alibaba's Qwen4-Max (16 Nov), Moonshot's Kimi K3.1 Pro Prime and Thinking Machines' Inkling 2 Mini (both 20 Nov), and\nDeepSeek's v4-pro (27 Nov). Anthropic's Fable 5.2 is listed at $8 / $40 with a one-million-token context. We name all makers on the same\nbasis and rank none. Release timeline\n0 3 R I S K · P 6\nL AW S , R U L E S & G U I DA N C E\n↑ Agenda\nEU · 2 Dec\nThe AI Act's synthetic-content transparency duties apply from 2 December 2026 after a four-month deferral. Headline penalties under the\nAct remain up to €35M or 7% of global turnover for prohibited practices. A check of the Commission's position on 25 Nov found no publicly\nannounced fine against a model provider to date. AI Act timeline · Enforcement status\nEU · in force\nUnder the Cyber Resilience Act, manufacturers selling into the EU must give an early warning of an actively exploited vulnerability within 24\nhours. This has applied since 11 September 2026; full obligations follow on 11 December 2027. It reaches flaws in third-party components,\nnot only your own code. European Commission\nIndia\nUNQUALIFIED\nA promised AI regulation consultation paper had still not been published at the end of November, according to a governance\ntracker. We could not confirm this against a government source and report it as an open question, not a finding. Governance tracker\n0 4 CA P I TA L · P 6\nI N V E S T M E N T S · $ 1 0 0 M A N D A B OV E\n↑ Agenda\nOnly rounds of $100M or more are reported. Valuations are excluded as a standing rule, because they can be contested by the parties.\nIsomorphic Labs\n17 Nov · AI drug\ndesign\n$5bn Series C, co-led by Greenoaks and Sequoia Capital, with Andreessen Horowitz, Alphabet, Thrive Capital, MGX, GV, CapitalG, Temasek\nand the UK Sovereign AI Fund listed among participants. The split between them is not disclosed. UNQUALIFIED\n taken from a funding\nrecord; we could not open the company's own announcement. Funding record\nMistral AI\n21 Nov · France\n€100M Series D from Deutsche Telekom's T.Capital Tech Fund, described as a first step toward a partnership to give German businesses\nand public authorities access to European AI. Funding record\nScience Corp\n17 Nov · neural\ninterfaces\n$400M Series D for brain-computer interface work combining implants with machine learning. UNQUALIFIED\n funding record; no company\nannouncement opened. Funding record\nImagen\nTechnologies\n21 Nov · clinical AI\n$100M for AI diagnostic imaging deployed in primary care. UNQUALIFIED\n funding record only. Funding record\nAltair\nSemiconductor\n26 Nov · Israel\n$100M Series A led by Maverick Silicon with Pitango participating, for low-power connectivity silicon, following a 2026 spin-out from Sony.\nFunding tracker\nWhy three rounds are listed. Other rounds of $100M or more were reported in this window, including in brain-computer interfaces and AI chip interconnect. We list those we could\npin to a date, an amount and a named lead investor. All three above rest on funding records rather than company announcements, and are tagged accordingly.\n0 4 CA P I TA L · P 6\nI N F R A S T R U C T U R E & CA PAC I T Y\n↑ Agenda\n28 Nov · Compute\nAMD said Microsoft had activated its first Helios rack-scale system in a research lab — liquid-cooled, 72 GPUs, 31TB of high-bandwidth\nmemory, aimed at inference and slated for wider Azure deployment. A second AMD item describes AI models predicting memory access\nwell enough to replace a large share of conventional memory while holding most performance, with cost savings reported across an initial\nserver fleet. UNQUALIFIED\n both reached us through daily briefs. Daily brief\n25–28 Nov ·\nDemand\nDell raised its fiscal 2027 revenue forecast to about $202bn, citing AI server demand. Amazon's chief executive described the company's AI\nbusiness at roughly a $25bn annualised run rate. For a buyer, both point the same way: hardware lead times and cloud pricing are set in a\nseller's market. UNQUALIFIED\n trade listing and daily brief rather than filings. As listed · Daily brief\n28 Nov · India\nIndia's national AI mission was reported to be directing subsidised compute toward inferencing rather than training, to put capacity behind\ndeployed applications. UNQUALIFIED\n single report; we could not open the mission's own notice. IndiaAI, as reported\n0 3 R I S K · P 6\nS I N C E E D I T I O N 0 8\n↑ Agenda\nEdition 08 led on an airline publishing a position on AI agents at its checkout, and advised readers to inventory the automated clients already reaching their purchase and account\nflows. In this fortnight that question moved from the checkout to the payment and the plumbing. A regulator was reported to be requiring human approval for agent-initiated\npayments; a cloud provider shipped controls for running agents in isolation; a second vendor set a protocol deadline for its agents. Our summary: the Edition 08 inventory is the\nprecondition for all three — you cannot approve, contain or re-platform agents you have not listed. The two banking stories that would have extended this thread furthest were\ndropped for want of a source we would stand behind; the register explains why. Daily brief · Vendor listings\n0 3 R I S K · P 6\nCAU T I O N N OT E\n↑ Agenda\nVerify anything you act on against its own source; every item above links to the source we used. Headlines, summaries, role tips, leadership actions and the advisory are the\neditor's wording, not any organisation's. Items tagged UNQUALIFIED\n rest on trade or secondary reporting we could not trace to a first-party release — thirty-two items in this\nedition carry that tag, and each names the kind of source it rests on. Most of those are trade digests, funding records or daily briefing sites rather than the originating\norganisation; where such a source itself credits a named outlet we say so, and we did not use any of them for an adverse claim about a named company. Seven of the twenty-three\nsectors produced no qualifying item inside the period; each carries an earlier sourced item instead, tagged BEFORE THIS PERIOD\n with its date, and should be read as background\nrather than news of the fortnight. Allegations are reported as allegations and are untested. Several figures come from companies that sell into the market they measure, and we\nstate that where it applies. This newsletter is drafted with Claude, a model made by Anthropic; Anthropic appears in this edition and is given no favourable treatment. No\npolitical statement is intended anywhere in this issue.\nWas this edition useful? Reply on LinkedIn, or write to jay@people-prime.com. · 👍\nThe AI Leadership Brief · Edition 09.15 · By Jayaraman (Jay) Ganapathi, People Prime Worldwide\n16–30 Nov 2026 · Page 6 of 6\n",
+    "blocks": [
+      {
+        "bbox": [
+          34.0,
+          28.7,
+          561.2,
+          52.1
+        ],
+        "text": "F O R T N I G H T LY · E D I T I O N 0 9.1 5\n1 6 – 3 0 N OV 2 0 2 6 · PAG E 6 O F 6\nThe AI Leadership Brief\n02 COST · 03 RISK · 04 CAPITAL"
+      },
+      {
+        "bbox": [
+          38.5,
+          70.4,
+          556.3,
+          79.7
+        ],
+        "text": "0 2 C O S T · P 6\nM O D E L R E L E A S E S A N D P R I C E S\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          92.1,
+          542.4,
+          117.0
+        ],
+        "text": "17 Nov\nOpenAI released GPT-6.2 Astra and Sol. Astra is listed at $8 per million input and $40 per million output tokens, which the tracker puts at\n20% below the previous Astra; Sol stays at $2 / $10. UNQUALIFIED\n prices taken from a release tracker, not the vendor's pricing page.\nRelease tracker"
+      },
+      {
+        "bbox": [
+          34.0,
+          122.1,
+          549.7,
+          138.7
+        ],
+        "text": "18 Nov\nGoogle released Gemini 4 Neon as a middle tier at $3 / $15 per million tokens, below Carbon's standard $4 / $20, which takes effect from 1\nDecember. If you budgeted on Carbon's introductory rate, that budget changes this week. UNQUALIFIED\n same tracker. Release tracker"
+      },
+      {
+        "bbox": [
+          34.0,
+          143.8,
+          547.4,
+          168.7
+        ],
+        "text": "16–27 Nov\nAlso released: Alibaba's Qwen4-Max (16 Nov), Moonshot's Kimi K3.1 Pro Prime and Thinking Machines' Inkling 2 Mini (both 20 Nov), and\nDeepSeek's v4-pro (27 Nov). Anthropic's Fable 5.2 is listed at $8 / $40 with a one-million-token context. We name all makers on the same\nbasis and rank none. Release timeline"
+      },
+      {
+        "bbox": [
+          38.5,
+          184.4,
+          556.3,
+          193.7
+        ],
+        "text": "0 3 R I S K · P 6\nL AW S , R U L E S & G U I DA N C E\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          206.8,
+          552.0,
+          231.0
+        ],
+        "text": "EU · 2 Dec\nThe AI Act's synthetic-content transparency duties apply from 2 December 2026 after a four-month deferral. Headline penalties under the\nAct remain up to €35M or 7% of global turnover for prohibited practices. A check of the Commission's position on 25 Nov found no publicly\nannounced fine against a model provider to date. AI Act timeline · Enforcement status"
+      },
+      {
+        "bbox": [
+          34.0,
+          236.8,
+          551.8,
+          261.0
+        ],
+        "text": "EU · in force\nUnder the Cyber Resilience Act, manufacturers selling into the EU must give an early warning of an actively exploited vulnerability within 24\nhours. This has applied since 11 September 2026; full obligations follow on 11 December 2027. It reaches flaws in third-party components,\nnot only your own code. European Commission"
+      },
+      {
+        "bbox": [
+          34.0,
+          266.8,
+          546.7,
+          282.7
+        ],
+        "text": "India\nUNQUALIFIED\nA promised AI regulation consultation paper had still not been published at the end of November, according to a governance\ntracker. We could not confirm this against a government source and report it as an open question, not a finding. Governance tracker"
+      },
+      {
+        "bbox": [
+          38.5,
+          298.4,
+          556.3,
+          307.7
+        ],
+        "text": "0 4 CA P I TA L · P 6\nI N V E S T M E N T S · $ 1 0 0 M A N D A B OV E\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          322.1,
+          426.7,
+          329.1
+        ],
+        "text": "Only rounds of $100M or more are reported. Valuations are excluded as a standing rule, because they can be contested by the parties."
+      },
+      {
+        "bbox": [
+          34.0,
+          335.8,
+          88.8,
+          360.0
+        ],
+        "text": "Isomorphic Labs\n17 Nov · AI drug\ndesign"
+      },
+      {
+        "bbox": [
+          104.9,
+          335.8,
+          553.6,
+          360.0
+        ],
+        "text": "$5bn Series C, co-led by Greenoaks and Sequoia Capital, with Andreessen Horowitz, Alphabet, Thrive Capital, MGX, GV, CapitalG, Temasek\nand the UK Sovereign AI Fund listed among participants. The split between them is not disclosed. UNQUALIFIED\n taken from a funding\nrecord; we could not open the company's own announcement. Funding record"
+      },
+      {
+        "bbox": [
+          34.0,
+          365.8,
+          544.6,
+          381.7
+        ],
+        "text": "Mistral AI\n21 Nov · France\n€100M Series D from Deutsche Telekom's T.Capital Tech Fund, described as a first step toward a partnership to give German businesses\nand public authorities access to European AI. Funding record"
+      },
+      {
+        "bbox": [
+          34.0,
+          386.8,
+          82.2,
+          411.7
+        ],
+        "text": "Science Corp\n17 Nov · neural\ninterfaces"
+      },
+      {
+        "bbox": [
+          104.9,
+          386.8,
+          546.9,
+          402.7
+        ],
+        "text": "$400M Series D for brain-computer interface work combining implants with machine learning. UNQUALIFIED\n funding record; no company\nannouncement opened. Funding record"
+      },
+      {
+        "bbox": [
+          34.0,
+          416.8,
+          93.7,
+          441.7
+        ],
+        "text": "Imagen\nTechnologies\n21 Nov · clinical AI"
+      },
+      {
+        "bbox": [
+          104.9,
+          416.8,
+          456.1,
+          424.5
+        ],
+        "text": "$100M for AI diagnostic imaging deployed in primary care. UNQUALIFIED\n funding record only. Funding record"
+      },
+      {
+        "bbox": [
+          34.0,
+          446.8,
+          84.7,
+          471.7
+        ],
+        "text": "Altair\nSemiconductor\n26 Nov · Israel"
+      },
+      {
+        "bbox": [
+          104.9,
+          446.8,
+          551.5,
+          462.7
+        ],
+        "text": "$100M Series A led by Maverick Silicon with Pitango participating, for low-power connectivity silicon, following a 2026 spin-out from Sony.\nFunding tracker"
+      },
+      {
+        "bbox": [
+          34.0,
+          477.4,
+          556.7,
+          493.3
+        ],
+        "text": "Why three rounds are listed. Other rounds of $100M or more were reported in this window, including in brain-computer interfaces and AI chip interconnect. We list those we could\npin to a date, an amount and a named lead investor. All three above rest on funding records rather than company announcements, and are tagged accordingly."
+      },
+      {
+        "bbox": [
+          38.5,
+          507.6,
+          556.3,
+          517.0
+        ],
+        "text": "0 4 CA P I TA L · P 6\nI N F R A S T R U C T U R E & CA PAC I T Y\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          530.1,
+          546.2,
+          563.2
+        ],
+        "text": "28 Nov · Compute\nAMD said Microsoft had activated its first Helios rack-scale system in a research lab — liquid-cooled, 72 GPUs, 31TB of high-bandwidth\nmemory, aimed at inference and slated for wider Azure deployment. A second AMD item describes AI models predicting memory access\nwell enough to replace a large share of conventional memory while holding most performance, with cost savings reported across an initial\nserver fleet. UNQUALIFIED\n both reached us through daily briefs. Daily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          568.3,
+          73.5,
+          584.2
+        ],
+        "text": "25–28 Nov ·\nDemand"
+      },
+      {
+        "bbox": [
+          104.9,
+          568.3,
+          554.5,
+          593.2
+        ],
+        "text": "Dell raised its fiscal 2027 revenue forecast to about $202bn, citing AI server demand. Amazon's chief executive described the company's AI\nbusiness at roughly a $25bn annualised run rate. For a buyer, both point the same way: hardware lead times and cloud pricing are set in a\nseller's market. UNQUALIFIED\n trade listing and daily brief rather than filings. As listed · Daily brief"
+      },
+      {
+        "bbox": [
+          34.0,
+          598.3,
+          547.2,
+          614.2
+        ],
+        "text": "28 Nov · India\nIndia's national AI mission was reported to be directing subsidised compute toward inferencing rather than training, to put capacity behind\ndeployed applications. UNQUALIFIED\n single report; we could not open the mission's own notice. IndiaAI, as reported"
+      },
+      {
+        "bbox": [
+          38.5,
+          630.6,
+          556.3,
+          640.0
+        ],
+        "text": "0 3 R I S K · P 6\nS I N C E E D I T I O N 0 8\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          650.6,
+          552.7,
+          689.1
+        ],
+        "text": "Edition 08 led on an airline publishing a position on AI agents at its checkout, and advised readers to inventory the automated clients already reaching their purchase and account\nflows. In this fortnight that question moved from the checkout to the payment and the plumbing. A regulator was reported to be requiring human approval for agent-initiated\npayments; a cloud provider shipped controls for running agents in isolation; a second vendor set a protocol deadline for its agents. Our summary: the Edition 08 inventory is the\nprecondition for all three — you cannot approve, contain or re-platform agents you have not listed. The two banking stories that would have extended this thread furthest were\ndropped for want of a source we would stand behind; the register explains why. Daily brief · Vendor listings"
+      },
+      {
+        "bbox": [
+          38.5,
+          702.6,
+          556.3,
+          712.0
+        ],
+        "text": "0 3 R I S K · P 6\nCAU T I O N N OT E\n↑ Agenda"
+      },
+      {
+        "bbox": [
+          34.0,
+          722.6,
+          560.1,
+          785.1
+        ],
+        "text": "Verify anything you act on against its own source; every item above links to the source we used. Headlines, summaries, role tips, leadership actions and the advisory are the\neditor's wording, not any organisation's. Items tagged UNQUALIFIED\n rest on trade or secondary reporting we could not trace to a first-party release — thirty-two items in this\nedition carry that tag, and each names the kind of source it rests on. Most of those are trade digests, funding records or daily briefing sites rather than the originating\norganisation; where such a source itself credits a named outlet we say so, and we did not use any of them for an adverse claim about a named company. Seven of the twenty-three\nsectors produced no qualifying item inside the period; each carries an earlier sourced item instead, tagged BEFORE THIS PERIOD\n with its date, and should be read as background\nrather than news of the fortnight. Allegations are reported as allegations and are untested. Several figures come from companies that sell into the market they measure, and we\nstate that where it applies. This newsletter is drafted with Claude, a model made by Anthropic; Anthropic appears in this edition and is given no favourable treatment. No\npolitical statement is intended anywhere in this issue."
+      },
+      {
+        "bbox": [
+          175.7,
+          789.3,
+          419.5,
+          796.5
+        ],
+        "text": "Was this edition useful? Reply on LinkedIn, or write to jay@people-prime.com. · 👍"
+      },
+      {
+        "bbox": [
+          34.0,
+          814.8,
+          561.3,
+          821.9
+        ],
+        "text": "The AI Leadership Brief · Edition 09.15 · By Jayaraman (Jay) Ganapathi, People Prime Worldwide\n16–30 Nov 2026 · Page 6 of 6"
+      }
+    ],
+    "links": [
+      {
+        "from": [
+          521.2,
+          68.2,
+          561.0,
+          81.0
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          105.0,
+          108.8,
+          154.5,
+          117.0
+        ],
+        "text": "Release tracker",
+        "uri": "https://tooldirectory.ai/blog/ai-tools-news-november-2026",
+        "page": null
+      },
+      {
+        "from": [
+          494.2,
+          130.5,
+          543.8,
+          138.8
+        ],
+        "text": "Release tracker",
+        "uri": "https://tooldirectory.ai/blog/ai-tools-news-november-2026",
+        "page": null
+      },
+      {
+        "from": [
+          173.2,
+          160.5,
+          225.8,
+          168.8
+        ],
+        "text": "Release timeline",
+        "uri": "https://llmgateway.io/timeline",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          183.0,
+          561.0,
+          195.0
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          264.0,
+          222.8,
+          309.8,
+          231.0
+        ],
+        "text": "AI Act timeline",
+        "uri": "https://thebotpost.com/ai-news/ai-regulation-eu-us-india-china-compared",
+        "page": null
+      },
+      {
+        "from": [
+          315.8,
+          222.8,
+          378.0,
+          231.0
+        ],
+        "text": "Enforcement status",
+        "uri": "https://ai.info/ethics/eu-ai-act-enforcement-fines-global-regulation-2026",
+        "page": null
+      },
+      {
+        "from": [
+          183.8,
+          252.8,
+          255.8,
+          261.0
+        ],
+        "text": "European Commission",
+        "uri": "https://digital-strategy.ec.europa.eu/en/policies/cra-reporting",
+        "page": null
+      },
+      {
+        "from": [
+          463.5,
+          274.5,
+          527.2,
+          282.8
+        ],
+        "text": "Governance tracker",
+        "uri": "https://purplemirror.substack.com/p/eu-asia-pacific-ai-governance-and",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          297.0,
+          561.0,
+          309.8
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          307.5,
+          351.8,
+          356.2,
+          360.0
+        ],
+        "text": "Funding record",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          251.2,
+          373.5,
+          300.0,
+          381.8
+        ],
+        "text": "Funding record",
+        "uri": "https://app.fundz.net/fundings/mistral-ai-funding-round-series-d-f917ad",
+        "page": null
+      },
+      {
+        "from": [
+          183.0,
+          394.5,
+          231.8,
+          402.8
+        ],
+        "text": "Funding record",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          407.2,
+          416.2,
+          456.0,
+          424.5
+        ],
+        "text": "Funding record",
+        "uri": "https://genztech.blog/funding-tracker/2026-11/",
+        "page": null
+      },
+      {
+        "from": [
+          105.0,
+          454.5,
+          155.2,
+          462.8
+        ],
+        "text": "Funding tracker",
+        "uri": "https://aifundingtracker.com/ai-funding-news-november-26-2026/",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          506.2,
+          561.0,
+          518.2
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          311.2,
+          555.0,
+          344.2,
+          563.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure",
+        "page": null
+      },
+      {
+        "from": [
+          351.8,
+          585.0,
+          378.8,
+          593.2
+        ],
+        "text": "As listed",
+        "uri": "https://dailyartifact.ai/tags/enterprise-ai",
+        "page": null
+      },
+      {
+        "from": [
+          384.8,
+          585.0,
+          417.8,
+          593.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://riorundown.substack.com/p/ai-news-nov-28-2026-ai-infrastructure",
+        "page": null
+      },
+      {
+        "from": [
+          414.0,
+          606.0,
+          476.2,
+          614.2
+        ],
+        "text": "IndiaAI, as reported",
+        "uri": "https://indiaai.gov.in/news",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          629.2,
+          561.0,
+          641.2
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          268.5,
+          681.8,
+          298.5,
+          689.2
+        ],
+        "text": "Daily brief",
+        "uri": "https://samonai.substack.com/p/ai-brief-november-28-2026",
+        "page": null
+      },
+      {
+        "from": [
+          303.8,
+          681.8,
+          346.5,
+          689.2
+        ],
+        "text": "Vendor listings",
+        "uri": "https://dailyartifact.ai/tags/enterprise-ai",
+        "page": null
+      },
+      {
+        "from": [
+          521.2,
+          701.2,
+          561.0,
+          713.2
+        ],
+        "text": "↑ Agenda",
+        "uri": null,
+        "page": 0
+      },
+      {
+        "from": [
+          336.0,
+          789.0,
+          405.0,
+          796.5
+        ],
+        "text": "jay@people-prime.com",
+        "uri": "mailto:jay@people-prime.com",
+        "page": null
+      }
+    ]
+  }
+]
