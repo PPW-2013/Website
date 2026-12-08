@@ -304,6 +304,7 @@ class ATSApplicationForm {
     this.jobObject = jobObject;
     this.termsModal = new ATSTermsModal();
     this.fileUpload = null;
+    this.isSubmitting = false;
 
     // Define input fields configurations in exact order
     this.fieldConfigs = [
@@ -506,6 +507,8 @@ class ATSApplicationForm {
   }
 
   async handleSubmit() {
+    if (this.isSubmitting) return;
+
     // Enforcement guard: check if job is closed before attempting submission
     if (this.jobObject && (this.jobObject.is_closed === true || this.jobObject.code === "JOB_CLOSED" || this.jobObject.status === "CLOSED")) {
       const closedMsg = this.jobObject.message || "This job is closed and no longer accepting applications.";
@@ -542,11 +545,12 @@ class ATSApplicationForm {
 
     if (!isFormValid) return;
 
-    // Form is valid - prepare submission
+    // Form is valid - prepare optimized submission
+    this.isSubmitting = true;
     this.submitBtn.disabled = true;
     this.submitBtn.innerHTML = `<span class="btn-spinner"></span> Submitting...`;
 
-    // Build FormData payload (needed for file upload + fields)
+    // Build FormData payload with single canonical snake_case keys expected by backend
     const formData = new FormData();
     formData.append("resume", this.resumeFile);
     formData.append("job_id", this.jobId);
@@ -555,44 +559,24 @@ class ATSApplicationForm {
     this.fieldConfigs.forEach(config => {
       const inputEl = this.form.querySelector(`#${config.id}`);
       const val = ATSValidation.cleanValue(inputEl.value, config.rules || {});
-
-      // Append original camelCase field name
-      formData.append(config.id, val);
-
-      // Map and append snake_case variant to match standard backend expectations
       const snakeCaseKey = config.id.replace(/([A-Z])/g, "_$1").toLowerCase();
-      formData.append(snakeCaseKey, val);
 
-      // Special mappings for common variations
-      if (config.id === "mobileNumber") {
-        formData.append("mobile", val);
-        formData.append("phone", val);
+      // Skip empty optional fields to keep payload minimal
+      if (!config.required && (!val || val.trim() === "")) {
+        return;
       }
-      if (config.id === "alternateMobile") {
-        formData.append("alternate_mobile_number", val);
-        formData.append("alt_mobile", val);
-      }
-      if (config.id === "experience") {
-        formData.append("years_of_experience", val);
-        formData.append("experience_years", val);
-      }
-      if (config.id === "email") {
-        formData.append("email_address", val);
-      }
+
+      formData.append(snakeCaseKey, val);
     });
 
     // Capture the applicant source from the URL (e.g., ?src=LinkedIn)
     const urlParams = new URLSearchParams(window.location.search);
-    const applicantSource = urlParams.get('src') || urlParams.get('source') || 'Company Career Portal';
+    const applicantSource = urlParams.get("src") || urlParams.get("source") || "Company Career Portal";
     formData.append("source", applicantSource);
-
-    // Handle Terms explicitly
     formData.append("accepted_terms", "true");
-    formData.append("terms_accepted", "true");
 
     try {
       const apiEndpoint = `https://ats.people-prime.com/api/public/jobs/${this.jobId}/apply/`;
-      console.log(`Submitting application to API: ${apiEndpoint}`);
 
       const response = await fetch(apiEndpoint, {
         method: "POST",
@@ -624,11 +608,12 @@ class ATSApplicationForm {
           if (errData && errData.message) {
             errorMsg = errData.message;
           } else if (errData && typeof errData === "object") {
-            const firstKey = Object.keys(errData)[0];
-            if (Array.isArray(errData[firstKey])) {
-              errorMsg = `${firstKey}: ${errData[firstKey].join(", ")}`;
-            } else if (typeof errData[firstKey] === "string") {
-              errorMsg = `${firstKey}: ${errData[firstKey]}`;
+            const errorBag = (errData.errors && typeof errData.errors === "object") ? errData.errors : errData;
+            const firstKey = Object.keys(errorBag)[0];
+            if (firstKey && Array.isArray(errorBag[firstKey])) {
+              errorMsg = `${firstKey}: ${errorBag[firstKey].join(", ")}`;
+            } else if (firstKey && typeof errorBag[firstKey] === "string") {
+              errorMsg = `${firstKey}: ${errorBag[firstKey]}`;
             }
           }
         } catch (_) {}
@@ -637,12 +622,13 @@ class ATSApplicationForm {
         return;
       }
 
-      const result = await response.json();
-      console.log("Application submitted successfully to backend:", result);
+      await response.json();
       this.onSubmitSuccess(formData);
     } catch (err) {
       console.error("API submission network error:", err);
       this.showFormError("A network error occurred while submitting your application. Please check your connection and try again.", false);
+    } finally {
+      this.isSubmitting = false;
     }
   }
 }

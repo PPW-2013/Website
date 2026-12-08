@@ -10,31 +10,75 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const ITEMS_PER_PAGE = 10;
   let currentPage = 1;
-  let allUniqueJobs = []; // Stores the full deduplicated list
-  let activeJobId = null;  // Tracks currently selected job for split preview
+  let allCachedJobs = null; // Stores deduplicated full job catalog to avoid redundant API calls
+  let allUniqueJobs = [];   // Stores filtered list for rendering
+  let activeJobId = null;   // Tracks currently selected job for split preview
 
-  // Fetch all jobs from API
+  function applyLocalFilters(jobs, searchQuery = "", locationQuery = "") {
+    let filtered = jobs;
+    if (searchQuery) {
+      const q = searchQuery.toLowerCase();
+      filtered = filtered.filter(job =>
+        (job.position || "").toLowerCase().includes(q) ||
+        (job.technology || "").toLowerCase().includes(q) ||
+        (job.job_code || "").toLowerCase().includes(q) ||
+        (job.required_skills || "").toString().toLowerCase().includes(q) ||
+        (job.location || "").toLowerCase().includes(q)
+      );
+    }
+    if (locationQuery) {
+      const locQ = locationQuery.toLowerCase();
+      filtered = filtered.filter(job =>
+        (job.location || "").toLowerCase().includes(locQ)
+      );
+    }
+    return filtered;
+  }
+
+  // Fetch all jobs from API once, then filter in-memory
   async function fetchJobs(searchQuery = "", locationQuery = "") {
+    if (allCachedJobs !== null) {
+      allUniqueJobs = applyLocalFilters(allCachedJobs, searchQuery, locationQuery);
+      currentPage = 1;
+      renderActivePage();
+      return;
+    }
+
     showLoading();
     try {
-      let allResults = [];
-      let url = `${BASE_API_URL}?page_size=1000`;
-      if (searchQuery) {
-        url += `&search=${encodeURIComponent(searchQuery)}`;
+      const firstPageUrl = `${BASE_API_URL}?page=1&page_size=100`;
+      const firstResp = await fetch(firstPageUrl);
+      if (!firstResp.ok) {
+        throw new Error(`HTTP error! status: ${firstResp.status}`);
+      }
+      const firstData = await firstResp.json();
+      let allResults = firstData.results || [];
+
+      const totalCount = firstData.count || allResults.length;
+      const pageSize = allResults.length || 100;
+      const totalPages = Math.ceil(totalCount / pageSize);
+
+      if (totalPages > 1) {
+        const pagePromises = [];
+        for (let page = 2; page <= totalPages; page++) {
+          pagePromises.push(
+            fetch(`${BASE_API_URL}?page=${page}&page_size=${pageSize}`)
+              .then(r => {
+                if (!r.ok) throw new Error(`HTTP error! status: ${r.status}`);
+                return r.json();
+              })
+          );
+        }
+        const remainingPages = await Promise.all(pagePromises);
+        remainingPages.forEach(pageData => {
+          if (pageData && Array.isArray(pageData.results)) {
+            allResults = allResults.concat(pageData.results);
+          }
+        });
       }
 
-      while (url) {
-        const response = await fetch(url);
-        if (!response.ok) {
-          throw new Error(`HTTP error! status: ${response.status}`);
-        }
-        const data = await response.json();
-        allResults = allResults.concat(data.results || []);
-        url = data.next; // will be null when there are no more pages
-      }
-      
       // Deduplicate jobs by job_code on the frontend
-      let cleanJobs = [];
+      const cleanJobs = [];
       const seenCodes = new Set();
       allResults.forEach(job => {
         const rawCode = job.job_code || "";
@@ -45,20 +89,12 @@ document.addEventListener("DOMContentLoaded", () => {
             cleanJobs.push(job);
           }
         } else {
-          // If there's no job code, include it or maybe skip? We'll include it.
           cleanJobs.push(job);
         }
       });
 
-      // Apply location filter locally if entered
-      if (locationQuery) {
-        const locQ = locationQuery.toLowerCase();
-        cleanJobs = cleanJobs.filter(job => 
-          (job.location || "").toLowerCase().includes(locQ)
-        );
-      }
-
-      allUniqueJobs = cleanJobs;
+      allCachedJobs = cleanJobs;
+      allUniqueJobs = applyLocalFilters(allCachedJobs, searchQuery, locationQuery);
       currentPage = 1;
       renderActivePage();
     } catch (error) {

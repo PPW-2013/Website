@@ -240,8 +240,8 @@ document.addEventListener("DOMContentLoaded", () => {
         ? `<button class="apply-btn" disabled style="opacity: 0.6; cursor: not-allowed; background: #475569; pointer-events: none;">Applications Closed</button>`
         : `<button id="applyNowBtn" class="apply-btn">Apply Now</button>`
     }
-        </div >
-      </div >
+        </div>
+      </div>
       `;
 
     container.appendChild(card);
@@ -285,7 +285,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // Render Success Screen
   function renderSuccessState() {
     container.innerHTML = `
-      < div class="job-detail-card" style = "padding: 60px 40px; text-align: center;" >
+      <div class="job-detail-card" style="padding: 60px 40px; text-align: center;">
         <div style="font-size: 64px; color: var(--primary-hover); margin-bottom: 24px; animation: scaleUp 0.4s ease-out;">✓</div>
         <h1 style="color: #ffffff; font-size: 32px; font-weight: 800; margin-bottom: 16px;">Application Submitted Successfully</h1>
         <p style="color: var(--text-muted); font-size: 16px; line-height: 1.8; max-width: 600px; margin: 0 auto 32px auto;">
@@ -294,31 +294,31 @@ document.addEventListener("DOMContentLoaded", () => {
         <div style="display: flex; justify-content: center;">
           <a href="activejobs.html" class="apply-btn" style="text-decoration: none;">Back to Jobs</a>
         </div>
-      </div >
-      `;
+      </div>
+    `;
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   // State utility functions
   function showLoading() {
     container.innerHTML = `
-      < div class="loading-spinner-container" >
+      <div class="loading-spinner-container">
         <div class="spinner"></div>
         <p>Loading job details...</p>
-      </div >
-      `;
+      </div>
+    `;
   }
 
   function showError(msg) {
     container.innerHTML = `
-      < div style = "max-width: 600px; margin: 40px auto;" >
+      <div style="max-width: 600px; margin: 40px auto;">
         <a href="activejobs.html" class="back-to-jobs-btn">&larr; Back to Active Jobs</a>
         <div class="error-message">
           <h3>Could not load details</h3>
           <p>${msg}</p>
         </div>
-      </div >
-      `;
+      </div>
+    `;
   }
 
   // Initial load
